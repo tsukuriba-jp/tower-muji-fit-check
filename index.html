@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet" />
+<title>tower×無印 フィット比較</title>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MKQ4P9QS');</script>
+<!-- End Google Tag Manager -->
+<style>
+:root{
+--page:#eaeaea;
+--bg:#ffffff; --col:#ffffff; --card:#ffffff;
+--ink:#111111; --ink2:#444444; --ink3:#5c5c5c;
+--line:#111111; --line2:#e3e3e0; --panel:#f4f4f2; --panel2:#e9e9e6;
+--photo:#f0f0ee;
+--btn-shadow:#dcdcdc;
+--accent:#dbe120; --wm:#f0f0f0;
+--marker:#ffdc00;
+--boxfill:#eef0f2;
+}
+@media (prefers-color-scheme: dark){
+:root{
+--page:#0d0d0d;
+--bg:#171717; --col:#171717; --card:#262626;
+--ink:#f4f4f4; --ink2:#c6c6c6; --ink3:#a8a8a8;
+--line:#f4f4f4; --line2:#333333; --panel:#202020; --panel2:#2c2c2c;
+--photo:#22252a;
+--btn-shadow:#3d3d3d;
+--accent:#dbe120; --wm:#202020;
+--boxfill:#1d2025;
+}
+}
+*{ box-sizing:border-box; }
+button, [role="button"], select, summary, input:not([type="checkbox"],[type="radio"]) { min-height:2rem; }
+body{
+margin:0; background:var(--page); color:var(--ink);
+font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+font-weight:500; line-height:1.8; -webkit-text-size-adjust:100%;
+padding:26px 14px 44px;
+}
+main{ max-width:1000px; margin:0 auto; background:var(--col); border-radius:28px; box-shadow:0 2px 28px rgba(0,0,0,.07); overflow:hidden; }
+section, .hero, footer{ padding:64px 44px; }
+section.band{ background:var(--panel); }
+footer{ padding-bottom:52px; }
+
+/* ---- hero ---- */
+.hero{ text-align:center; padding-top:72px; padding-bottom:56px; }
+.hero-label{ font-size:.85rem; font-weight:900; letter-spacing:.22em; text-transform:uppercase; margin:0 0 26px; display:flex; align-items:center; justify-content:center; gap:9px; }
+.hero-tag{ display:inline-block; border:1.5px solid var(--ink); border-radius:999px; padding:5px 20px; font-size:.8rem; font-weight:700; letter-spacing:.1em; margin:0 0 30px; }
+.dot{ flex:0 0 auto; width:9px; height:9px; border-radius:50%; background:var(--accent); }
+h1{ margin:0; }
+h1 .en{ display:block; font-size:clamp(3.2rem,11vw,5.8rem); font-weight:900; line-height:1.05; letter-spacing:-.01em; }
+h1 .ja{ display:block; position:relative; width:fit-content; max-width:100%; font-size:clamp(1.45rem,4.2vw,1.95rem); font-weight:900; letter-spacing:.08em; margin:22px auto 0; padding-bottom:10px; }
+h1 .ja::after{ content:""; position:absolute; left:4px; right:4px; bottom:0; height:7px; background:var(--marker); border-radius:999px; }
+.lead{ color:var(--ink2); font-size:.95rem; margin:26px auto 0; max-width:620px; text-align:left; }
+.lead strong{ color:var(--ink); }
+.hero-note{ font-size:.8rem; color:var(--ink3); margin:14px auto 0; max-width:620px; text-align:left; }
+
+/* ---- section heads ---- */
+.sec-head{ position:relative; margin:0 0 34px; }
+.sec-head .wm{ position:absolute; top:-40px; left:50%; transform:translateX(-50%); font-size:clamp(4.2rem,15vw,8.5rem); font-weight:900; letter-spacing:.02em; line-height:1; color:var(--wm); white-space:nowrap; pointer-events:none; }
+section.band .sec-head .wm{ color:var(--panel2); }
+.point-no{ position:relative; display:flex; align-items:center; justify-content:center; gap:16px; font-size:1.05rem; font-weight:900; letter-spacing:.2em; margin:0 auto 18px; max-width:560px; }
+.point-no::before, .point-no::after{ content:""; flex:1; height:1.5px; background:var(--ink); }
+h2{ position:relative; width:fit-content; max-width:100%; font-size:clamp(2rem,6vw,2.75rem); font-weight:900; letter-spacing:.05em; margin:0 auto; padding-bottom:12px; line-height:1.35; text-align:center; }
+h2::after{ content:""; position:absolute; left:4px; right:4px; bottom:0; height:8px; background:var(--marker); border-radius:999px; }
+.sec-sub{ text-align:left; color:var(--ink2); font-size:.9rem; margin:14px auto 0; max-width:640px; }
+
+/* ---- product selector ---- */
+.prod-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; }
+.prod-btn{
+appearance:none; font:inherit; text-align:left; cursor:pointer;
+background:var(--bg); color:var(--ink); border:1.5px solid var(--line2); border-radius:16px;
+padding:12px 12px 10px; min-height:44px;
+transition:border-color .15s ease, background-color .15s ease;
+}
+.prod-btn:hover{ border-color:var(--ink3); }
+.prod-btn:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.prod-btn[aria-pressed="true"]{ border:1.5px solid var(--ink); background:var(--panel); box-shadow:inset 0 0 0 1px var(--ink); }
+.prod-btn .thumb{ background:var(--photo); border-radius:10px; height:86px; display:flex; align-items:center; justify-content:center; overflow:hidden; margin-bottom:8px; }
+.prod-btn .thumb img{ max-width:92%; max-height:80px; object-fit:contain; mix-blend-mode:multiply; }
+.prod-btn .pname{ display:block; font-size:.86rem; font-weight:700; line-height:1.45; }
+.prod-btn .psize{ display:block; font-size:.74rem; color:var(--ink3); margin-top:2px; letter-spacing:.03em; }
+@media (prefers-color-scheme: dark){
+.prod-btn .thumb img{ mix-blend-mode:screen; filter:invert(1); }
+}
+
+/* ---- detail ---- */
+.detail{ display:grid; grid-template-columns:1.05fr .95fr; background:var(--card); border-radius:20px; overflow:hidden; }
+.illus{ background:var(--photo); padding:26px 14px 12px; text-align:center; display:flex; flex-direction:column; justify-content:center; }
+.illus img.pline{ width:100%; max-width:440px; height:280px; object-fit:contain; display:block; margin:0 auto; mix-blend-mode:multiply; }
+@media (prefers-color-scheme: dark){
+.illus img.pline{ mix-blend-mode:screen; filter:invert(1); }
+}
+.illus-cap{ font-size:.8rem; color:var(--ink2); margin:10px 0 2px; letter-spacing:.03em; }
+.detail-info{ padding:26px 24px 28px; border-left:1px solid var(--line2); }
+.detail-info h3{ font-size:1.55rem; font-weight:800; line-height:1.45; margin:0 0 4px; }
+.models{ color:var(--ink3); font-size:.84rem; letter-spacing:.06em; margin:0 0 14px; }
+table.spec{ border-collapse:collapse; width:100%; font-size:.9rem; }
+table.spec th, table.spec td{ border-top:1px solid var(--line2); padding:8px 4px; vertical-align:top; }
+table.spec th{ text-align:left; width:6.5em; color:var(--ink2); font-weight:700; white-space:nowrap; font-size:.8rem; letter-spacing:.08em; }
+.note{ font-size:.86rem; color:var(--ink2); background:var(--panel); border-radius:12px; padding:14px 16px; margin-top:14px; }
+.detail-info .btn{ margin-top:16px; }
+
+/* ---- scale diagram ---- */
+.scale-wrap{ margin-top:34px; background:var(--card); border-radius:20px; padding:26px 24px 20px; }
+.scale-wrap h3{ font-size:1.35rem; font-weight:900; letter-spacing:.05em; margin:0 0 6px; text-align:center; }
+.scale-wrap .cap{ text-align:center; font-size:.8rem; color:var(--ink3); margin:0 0 20px; }
+.scale-row{ display:flex; align-items:flex-end; gap:18px; overflow-x:auto; padding:6px 2px 2px; }
+.scale-item{ flex:0 0 auto; text-align:center; }
+.scale-rect{ margin:0 auto; border:1.5px solid var(--ink); background:var(--boxfill); }
+.scale-rect.tower{ background:transparent; border-style:dashed; }
+.scale-lab{ font-size:.7rem; font-weight:700; line-height:1.4; margin-top:7px; max-width:110px; }
+.scale-lab .dim{ display:block; color:var(--ink3); font-weight:500; letter-spacing:.02em; }
+
+/* ---- muji cards ---- */
+.group-head{ display:flex; align-items:center; gap:10px; font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif; font-size:1.35rem; font-weight:700; letter-spacing:.04em; line-height:1.4; margin:30px 0 16px; }
+.group-head .dot{ width:16px; height:16px; }
+.group-head:first-of-type{ margin-top:0; }
+.carousel-wrap{ position:relative; }
+.carousel-wrap .muji-grid{ min-width:0; }
+.slide-btn{
+appearance:none; font:inherit; cursor:pointer; position:absolute; top:50%; transform:translateY(-50%); z-index:6;
+width:60px; height:60px; min-height:60px; padding:0; border-radius:50%; border:none;
+background:#e60012; color:#ffffff;
+display:flex; align-items:center; justify-content:center; font-size:2.1rem; font-weight:700; line-height:1;
+box-shadow:0 4px 16px rgba(0,0,0,.30);
+transition:opacity .15s ease, background-color .15s ease;
+}
+.carousel-wrap > .slide-prev{ left:-22px; }
+.carousel-wrap > .slide-next{ right:-22px; }
+.slide-btn span{ display:block; transform:translateY(-2px); }
+.carousel-wrap > .slide-prev span{ margin-right:-3px; }
+.carousel-wrap > .slide-next span{ margin-left:-3px; }
+.slide-dots{ display:flex; justify-content:center; align-items:center; gap:10px; padding:4px 0 2px; }
+.slide-dots button{
+appearance:none; width:12px; height:12px; min-height:12px; padding:0; border-radius:50%; border:none;
+background:var(--ink3); opacity:.4; cursor:pointer;
+}
+.slide-dots button[aria-current="true"]{ background:#e60012; opacity:1; }
+.slide-dots button:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+section.band .slide-btn{ background:#e60012; }
+.slide-btn:hover{ opacity:.82; }
+.slide-btn:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.slide-btn:disabled{ opacity:.28; cursor:default; }
+.slide-btn:disabled:hover{ opacity:.28; }
+.muji-grid{ display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; padding:4px 2px 14px; -webkit-overflow-scrolling:touch; }
+.muji-card{ flex:0 0 100%; scroll-snap-align:center; background:var(--card); border:1px solid var(--line2); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; }
+section.band .muji-card{ background:var(--bg); }
+.muji-thumb{ background:var(--photo); height:170px; display:flex; align-items:center; justify-content:center; padding:14px; }
+.muji-thumb img{ max-width:88%; max-height:142px; object-fit:contain; mix-blend-mode:multiply; }
+@media (prefers-color-scheme: dark){
+.muji-thumb img{ mix-blend-mode:screen; filter:invert(1); }
+}
+.muji-thumb .noimg{ font-size:.82rem; font-weight:700; letter-spacing:.18em; color:var(--ink3); border:1.5px dashed var(--ink3); border-radius:10px; padding:10px 18px; }
+.muji-body{ padding:16px 58px 18px; display:flex; flex-direction:column; flex:1; }
+.muji-body h3{ font-size:1.15rem; font-weight:800; line-height:1.5; margin:0 0 4px; }
+.muji-size{ font-size:.82rem; color:var(--ink3); letter-spacing:.04em; margin:0 0 8px; }
+.muji-fit{ font-size:.88rem; color:var(--ink2); margin:0 0 16px; flex:1; }
+
+/* ---- custom picker ---- */
+.custom-block{ margin-top:44px; }
+.picker{ display:flex; flex-wrap:wrap; gap:12px; align-items:stretch; margin:4px 0 0; }
+.picker select{
+flex:1 1 260px; font:inherit; font-size:.92rem; font-weight:700; color:var(--ink);
+background:var(--bg); border:1.5px solid var(--ink); border-radius:12px;
+padding:10px 12px; min-height:48px; max-width:100%;
+}
+.picker select:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.picker-note{ font-size:.8rem; color:var(--ink3); margin:10px 0 0; text-align:left; }
+.custom-empty{ font-size:.88rem; color:var(--ink3); margin:14px 0 0; }
+.muji-card.custom{ position:relative; }
+.remove-btn{
+appearance:none; position:absolute; top:8px; right:8px; z-index:3;
+width:34px; height:34px; min-height:34px; border-radius:50%;
+background:var(--card); color:var(--ink); border:1.5px solid var(--ink);
+font:inherit; font-size:1rem; font-weight:900; line-height:1; cursor:pointer;
+display:flex; align-items:center; justify-content:center;
+}
+section.band .remove-btn{ background:var(--bg); }
+.remove-btn:hover{ background:var(--panel); }
+.remove-btn:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.verdict{
+display:inline-block; font-size:.82rem; font-weight:900; letter-spacing:.06em;
+border:1.5px solid var(--ink); border-radius:999px; padding:3px 14px; margin:0 0 8px;
+}
+.verdict.ok, .verdict.hook{ background:var(--accent); }
+.verdict.no{ color:var(--ink3); border-color:var(--ink3); }
+.vs{ font-size:.76rem; color:var(--ink3); margin:0 0 10px; line-height:1.65; }
+
+/* ---- code search ---- */
+.code-block{ margin-top:44px; }
+.picker input[type="text"]{
+flex:1 1 240px; font:inherit; font-size:.92rem; font-weight:700; color:var(--ink);
+background:var(--bg); border:1.5px solid var(--ink); border-radius:12px;
+padding:10px 12px; min-height:48px; max-width:100%;
+}
+.picker input[type="text"]:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.code-result{ margin-top:16px; }
+.code-msg{ font-size:.92rem; font-weight:700; margin:0; text-align:left; }
+.ext-btns{ display:flex; flex-wrap:wrap; gap:12px; margin:14px 0 20px; }
+.manual-form{ background:var(--card); border:1px solid var(--line2); border-radius:16px; padding:18px; text-align:left; }
+section.band .manual-form{ background:var(--bg); }
+.manual-head{ font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif; font-size:1.15rem; font-weight:700; letter-spacing:.04em; line-height:1.4; margin:0 0 12px; }
+.manual-row{ display:flex; flex-wrap:wrap; gap:12px 18px; margin-bottom:14px; align-items:flex-end; }
+.manual-row label{ font-size:.84rem; font-weight:700; color:var(--ink2); display:flex; align-items:center; gap:6px; }
+.manual-row input[type="number"]{
+width:5.4em; font:inherit; font-size:.92rem; font-weight:700; color:var(--ink);
+background:var(--bg); border:1.5px solid var(--ink); border-radius:10px; padding:8px 10px; min-height:44px;
+}
+.manual-row select{
+font:inherit; font-size:.9rem; font-weight:700; color:var(--ink);
+background:var(--bg); border:1.5px solid var(--ink); border-radius:10px; padding:8px 10px; min-height:44px; max-width:100%;
+}
+.manual-row input[type="number"]:focus-visible, .manual-row select:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.code-note{ font-size:.82rem; color:var(--ink3); margin:0 0 10px; }
+
+/* ---- BUTTON 05 ---- */
+.btn{
+position:relative; display:inline-flex; align-items:center; min-height:48px; padding:10px 20px 10px 26px; border-radius:0;
+font-size:.88rem; font-weight:700; letter-spacing:.08em; text-decoration:none; cursor:pointer;
+background:var(--bg); color:var(--ink); border:1.5px solid transparent;
+transition:background-color .15s ease, color .15s ease;
+}
+.btn::before{
+content:""; position:absolute; inset:2px; box-sizing:border-box;
+background:var(--btn-shadow); z-index:0; pointer-events:none;
+}
+.btn::after{
+content:""; position:absolute; inset:-1.5px; box-sizing:border-box;
+border:1.5px solid var(--ink); z-index:2; pointer-events:none;
+}
+.btn-tx{ position:relative; z-index:1; display:inline-flex; align-items:center; gap:16px; }
+.btn-tx::after{ content:"→"; font-weight:700; line-height:1; transition:transform .15s ease; }
+.btn:hover .btn-tx::after, .btn:active .btn-tx::after{ transform:translateX(4px); }
+.btn:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.muji-body .btn{ align-self:flex-start; }
+
+/* ---- footer notes ---- */
+footer .notes{ font-size:.84rem; color:var(--ink2); }
+footer .notes h2{ text-align:left; font-size:1.4rem; margin-left:0; margin-right:0; margin-bottom:12px; padding-bottom:8px; }
+footer .notes h2::after{ left:2px; right:2px; height:6px; }
+footer .notes ul{ margin:0; padding-left:1.2em; }
+footer .notes li{ margin-bottom:8px; }
+footer .credit{ font-size:.78rem; color:var(--ink3); margin-top:26px; }
+
+@media (max-width:760px){
+.muji-card{ flex-basis:100%; }
+.muji-body{ padding-left:52px; padding-right:52px; }
+.slide-btn{ width:50px; height:50px; min-height:50px; font-size:1.8rem; }
+.carousel-wrap > .slide-prev{ left:-14px; }
+.carousel-wrap > .slide-next{ right:-14px; }
+body{ padding:14px 8px 30px; }
+main{ border-radius:22px; }
+section, .hero, footer{ padding:44px 20px; }
+.hero{ padding-top:52px; }
+.detail{ grid-template-columns:1fr; }
+.detail-info{ border-left:none; border-top:1px solid var(--line2); }
+.illus img.pline{ height:220px; }
+.prod-grid{ grid-template-columns:repeat(auto-fill,minmax(128px,1fr)); }
+.scale-wrap{ padding:20px 14px 14px; }
+}
+@media (prefers-reduced-motion: reduce){
+*{ transition:none !important; }
+.muji-grid{ scroll-behavior:auto; }
+}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MKQ4P9QS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<main>
+  <div class="hero">
+    <p class="hero-label"><span class="dot"></span>TOWER × MUJI FIT CHECK<span class="dot"></span></p>
+    <p class="hero-tag">山崎実業 tower × 無印良品</p>
+    <h1>
+      <span class="en">tower × MUJI</span>
+      <span class="ja">無印アイテム、入る？入らない？</span>
+    </h1>
+    <p class="lead">towerのマグネット収納11製品に、<strong>無印良品の定番アイテム</strong>が本当に収まるのかを、両方の線画と実寸で比べるページです。<br />製品を選ぶと、ぴったり収まる無印アイテムが並びます。</p>
+    <p class="hero-note">無印アイテムの実寸は公式スペックで確認済み。<br />収まりは下記の注意書きもあわせてご覧ください。</p>
+  </div>
+
+  <section>
+    <div class="sec-head">
+      <span class="wm" aria-hidden="true">SELECT</span>
+      <p class="point-no">POINT 01</p>
+      <h2>tower製品を選ぶ</h2>
+    </div>
+    <div class="prod-grid" id="prodGrid" role="group" aria-label="tower製品一覧"></div>
+  </section>
+
+  <section class="band">
+    <div class="sec-head">
+      <span class="wm" aria-hidden="true">FIT</span>
+      <p class="point-no">POINT 02</p>
+      <h2 id="fitTitle">収まる無印アイテム</h2>
+      <p class="sec-sub" id="fitSub"></p>
+    </div>
+
+    <div id="fitGroups"></div>
+
+    <div class="custom-block">
+      <p class="group-head"><span class="dot"></span>自分で選んで追加</p>
+      <div class="picker">
+        <select id="customSelect" aria-label="追加する無印アイテムを選ぶ"></select>
+        <button type="button" class="btn" id="customAdd"><span class="btn-tx">追加する</span></button>
+      </div>
+      <p class="picker-note">おすすめ一覧にないアイテムも、無印アイテム全39点から選んで、いま選んでいるtower製品に収まるかその場で判定できます。tower製品を切り替えると、追加したアイテムの判定も自動で計算し直します。判定はスペースの目安寸法にもとづく自動判定です。実際の収まりは実測でご確認ください。</p>
+      <p class="custom-empty" id="customEmpty">まだ追加したアイテムはありません。上のプルダウンから選んでください。</p>
+      <div class="carousel-wrap" id="customCarousel" hidden>
+        <button type="button" class="slide-btn slide-prev" id="customPrev" aria-label="前のアイテムへ"><span aria-hidden="true">‹</span></button>
+        <div class="muji-grid" id="customGrid"></div>
+        <button type="button" class="slide-btn slide-next" id="customNext" aria-label="次のアイテムへ"><span aria-hidden="true">›</span></button>
+        <div class="slide-dots" id="customDots"></div>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <p class="group-head"><span class="dot"></span>商品コードで探す</p>
+      <div class="picker">
+        <input type="text" id="codeInput" inputmode="numeric" autocomplete="off" placeholder="8桁の商品コード（例：18994298）" aria-label="商品コード（8桁）" />
+        <button type="button" class="btn" id="codeBtn"><span class="btn-tx">コードで探す</span></button>
+      </div>
+      <p class="picker-note">無印良品の商品コード（8桁）を入れると、対応表に登録済みの商品ならその場で判定つきのカードが追加されます。未登録のコードは推測で補わず、外部検索と実寸の手入力で比べられます。</p>
+      <div id="codeResult" class="code-result" hidden>
+        <p class="code-msg" id="codeMsg"></p>
+        <div id="codeMissing" hidden>
+          <div class="ext-btns">
+            <a class="btn" id="rakutenBtn" href="#" target="_blank" rel="noopener"><span class="btn-tx">楽天市場でコード検索</span></a>
+            <a class="btn" id="amzCodeBtn" href="#" target="_blank" rel="noopener sponsored"><span class="btn-tx">Amazonでコード検索</span></a>
+          </div>
+          <form id="manualForm" class="manual-form">
+            <p class="manual-head">実寸を入力して判定する</p>
+            <div class="manual-row">
+              <label>形
+                <select id="manShape" aria-label="形を選ぶ">
+                  <option value="box">幅・奥行・高さ</option>
+                  <option value="cyl">直径・高さ</option>
+                </select>
+              </label>
+            </div>
+            <div class="manual-row" id="manBoxRow">
+              <label>幅 <input type="number" id="manW" min="0" step="0.1" inputmode="decimal" /> cm</label>
+              <label>奥行 <input type="number" id="manD" min="0" step="0.1" inputmode="decimal" /> cm</label>
+              <label>高さ <input type="number" id="manH" min="0" step="0.1" inputmode="decimal" /> cm</label>
+            </div>
+            <div class="manual-row" id="manCylRow" hidden>
+              <label>直径 <input type="number" id="manDia" min="0" step="0.1" inputmode="decimal" /> cm</label>
+              <label>高さ <input type="number" id="manHC" min="0" step="0.1" inputmode="decimal" /> cm</label>
+            </div>
+            <p class="code-note" id="manErr"></p>
+            <button type="submit" class="btn"><span class="btn-tx">この実寸で判定する</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <div class="notes">
+      <h2>サイズと判定について</h2>
+      <ul>
+        <li>無印良品アイテムの実寸は、公式スペック（楽天市場の無印良品公式ショップ、アスクルのメーカー仕様など）で確認した値です。</li>
+        <li>tower側の内寸は、ダストボックス＆収納ケース（内寸15×7×17.5cm）以外は公式に公表されていないため、外寸から壁厚を差し引いた<strong>目安</strong>で判定しています。収まりは目安としてご覧ください。際どいものは各カードに「実測推奨」と記しています。</li>
+        <li>「そのほかに収まるアイテム（自動判定）」は、アイテムの実寸とスペースの目安寸法から自動で判定したものです。定番アイテムとあわせて各製品のスライドに最大25点まで表示しています。際どいものは実測でご確認ください。</li>
+        <li>トレイ型のラック（バスルーム系）は、ボトルの高さがフチを超えても立てて置けるため、底面に載るかどうかで判定しています。</li>
+        <li>「Amazonで探す」はAmazonアソシエイトのリンクです（当サイトはAmazonアソシエイト・プログラムの参加者です）。価格・在庫はリンク先でご確認ください。</li>
+        <li>線画は実物の形状をもとに描いたイラストです。色や質感は実物と異なります。</li>
+        <li>「商品コードで探す」は、商品リスト（products.json）の対応表に登録されたコードのみ自動で判定します。未登録のコードは推測で補わず、外部検索と実寸の手入力で比べる形にしています。</li>
+      </ul>
+      <p class="credit">towerは山崎実業株式会社の、無印良品は株式会社良品計画の製品・商標です。本ページは各社の公式ページではありません。</p>
+    </div>
+  </footer>
+</main>
+
+<script>
+var TAG = "tarozirobr-22";
+function amz(name){
+  return "https://www.amazon.co.jp/s?k=" + encodeURIComponent(name) + "&tag=" + TAG;
+}
+
+/* 無印アイテムの商品リストは data:application/json;base64,WwogIHsKICAgICJjb2RlIjogIjE4OTk0Mjk4IiwKICAgICJzbHVnIjogInBldC1zcHJheS0zMCIsCiAgICAibmFtZSI6ICJQRVTlsI/liIbjgZHjg5zjg4jjg6sg44K544OX44Os44O844K/44Kk44OX44O7MzBtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQzLjE1w5fpq5jjgZU5Ljg1Y20iLAogICAgInciOiAzLjE1LAogICAgImQiOiAzLjE1LAogICAgImgiOiA5Ljg1LAogICAgInNob3J0IjogIuOCueODl+ODrOODvDMwbWwiCiAgfSwKICB7CiAgICAiY29kZSI6ICIxODk5NDI0MyIsCiAgICAic2x1ZyI6ICJwZXQtcHVtcC0zMCIsCiAgICAibmFtZSI6ICJQRVTlsI/liIbjgZHjg5zjg4jjg6sg44Od44Oz44OX44K/44Kk44OX44O7MzBtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQzLjE1w5fpq5jjgZU5Ljg1Y20iLAogICAgInciOiAzLjE1LAogICAgImQiOiAzLjE1LAogICAgImgiOiA5Ljg1LAogICAgInNob3J0IjogIuODneODs+ODlzMwbWwiCiAgfSwKICB7CiAgICAiY29kZSI6ICIxODk5NDIzNiIsCiAgICAic2x1ZyI6ICJwZXQtcHVtcC0xNSIsCiAgICAibmFtZSI6ICJQRVTlsI/liIbjgZHjg5zjg4jjg6sg44Od44Oz44OX44K/44Kk44OX44O7MTVtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQyLjTDl+mrmOOBlTguN2NtIiwKICAgICJ3IjogMi40LAogICAgImQiOiAyLjQsCiAgICAiaCI6IDguNywKICAgICJzaG9ydCI6ICLjg53jg7Pjg5cxNW1sIgogIH0sCiAgewogICAgImNvZGUiOiAiMTg5OTQxODIiLAogICAgInNsdWciOiAicGUtb25ldG91Y2gtNTAiLAogICAgIm5hbWUiOiAi44Od44Oq44Ko44OB44Os44Oz5bCP5YiG44GR44Oc44OI44OrIOODr+ODs+OCv+ODg+ODgeOCreODo+ODg+ODl+ODuzUwbWwiLAogICAgInNpemUiOiAi55u05b6EMy4wNcOX6auY44GVMTAuMGNtIiwKICAgICJ3IjogMy4wNSwKICAgICJkIjogMy4wNSwKICAgICJoIjogMTAsCiAgICAic2hvcnQiOiAi44Ov44Oz44K/44OD44OBNTBtbCIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogImFjcnlsaWMtY2FzZS1sIiwKICAgICJuYW1lIjogIuOCouOCr+ODquODq+Wwj+WIhuOBkeOCseODvOOCuSBMIiwKICAgICJzaXplIjogIuebtOW+hDMuNcOX6auY44GVNC4zY20iLAogICAgInciOiAzLjUsCiAgICAiZCI6IDMuNSwKICAgICJoIjogNC4zLAogICAgInNob3J0IjogIuOCouOCr+ODquODq+OCseODvOOCuUwiCiAgfSwKICB7CiAgICAiY29kZSI6ICI2MTgzODMwNCIsCiAgICAic2x1ZyI6ICJnbGFzcy1qYXItMTcwIiwKICAgICJuYW1lIjogIuOCveODvOODgOOCrOODqeOCueWvhuWwgeODk+ODsyDntIQxNzBtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQ4w5fpq5jjgZU3Y20iLAogICAgInciOiA4LAogICAgImQiOiA4LAogICAgImgiOiA3LAogICAgInNob3J0IjogIuWvhuWwgeODk+ODszE3MG1sIgogIH0sCiAgewogICAgImNvZGUiOiAiNjE4MzgzMTEiLAogICAgInNsdWciOiAiZ2xhc3MtamFyLTIyNSIsCiAgICAibmFtZSI6ICLjgr3jg7zjg4Djgqzjg6njgrnlr4blsIHjg5Pjg7Mg57SEMjI1bWwiLAogICAgInNpemUiOiAi55u05b6EOMOX6auY44GVOGNtIiwKICAgICJ3IjogOCwKICAgICJkIjogOCwKICAgICJoIjogOCwKICAgICJzaG9ydCI6ICLlr4blsIHjg5Pjg7MyMjVtbCIKICB9LAogIHsKICAgICJjb2RlIjogIjAyNTQ3NjkxIiwKICAgICJzbHVnIjogInBwLWNhc2UtbSIsCiAgICAibmFtZSI6ICLjg53jg6rjg5fjg63jg5Tjg6zjg7PlsI/nianjgrHjg7zjgrnjg7tNIiwKICAgICJzaXplIjogIjYuNMOXNS4yw5fpq5jjgZUyLjBjbSIsCiAgICAidyI6IDYuNCwKICAgICJkIjogNS4yLAogICAgImgiOiAyLAogICAgInNob3J0IjogIuWwj+eJqeOCseODvOOCuU0iCiAgfSwKICB7CiAgICAiY29kZSI6ICI4MjIwMjkzOSIsCiAgICAic2x1ZyI6ICJwcC1jYXNlLXMiLAogICAgIm5hbWUiOiAi44Od44Oq44OX44Ot44OU44Os44Oz5bCP54mp44Kx44O844K544O7UyIsCiAgICAic2l6ZSI6ICIzLjfDlzEww5fpq5jjgZUxLjJjbSIsCiAgICAidyI6IDEwLAogICAgImQiOiAzLjcsCiAgICAiaCI6IDEuMiwKICAgICJzaG9ydCI6ICLlsI/nianjgrHjg7zjgrlTIgogIH0sCiAgewogICAgImNvZGUiOiAiODIyMDI5MjIiLAogICAgInNsdWciOiAicHAtY2FzZS1zcyIsCiAgICAibmFtZSI6ICLjg53jg6rjg5fjg63jg5Tjg6zjg7PlsI/nianjgrHjg7zjgrnjg7tTUyIsCiAgICAic2l6ZSI6ICI2LjPDlzMuN8OX6auY44GVMS4yY20iLAogICAgInciOiA2LjMsCiAgICAiZCI6IDMuNywKICAgICJoIjogMS4yLAogICAgInNob3J0IjogIuWwj+eJqeOCseODvOOCuVNTIgogIH0sCiAgewogICAgImNvZGUiOiAiODIyMDI5NDYiLAogICAgInNsdWciOiAicHAtY2FzZS1sIiwKICAgICJuYW1lIjogIuODneODquODl+ODreODlOODrOODs+Wwj+eJqeOCseODvOOCueODu0wiLAogICAgInNpemUiOiAiMTHDlzcuNcOX6auY44GVNC42Y20iLAogICAgInciOiAxMSwKICAgICJkIjogNy41LAogICAgImgiOiA0LjYsCiAgICAic2hvcnQiOiAi5bCP54mp44Kx44O844K5TCIKICB9LAogIHsKICAgICJjb2RlIjogIjAyNTQ3NjUzIiwKICAgICJzbHVnIjogInBwLXBpbGwtcyIsCiAgICAibmFtZSI6ICLjg53jg6rjg5fjg63jg5Tjg6zjg7Pjg5Tjg6vjgrHjg7zjgrnjg7tTIiwKICAgICJzaXplIjogIjguNcOXNi42w5fpq5jjgZUyLjBjbSIsCiAgICAidyI6IDguNSwKICAgICJkIjogNi42LAogICAgImgiOiAyLAogICAgInNob3J0IjogIuODlOODq+OCseODvOOCuVMiCiAgfSwKICB7CiAgICAiY29kZSI6ICI4MjIwMjkxNSIsCiAgICAic2x1ZyI6ICJwcC1waWxsLWwiLAogICAgIm5hbWUiOiAi44Od44Oq44OX44Ot44OU44Os44Oz44OU44Or44Kx44O844K544O7TCIsCiAgICAic2l6ZSI6ICIxN8OXNi42w5fpq5jjgZUyLjBjbSIsCiAgICAidyI6IDE3LAogICAgImQiOiA2LjYsCiAgICAiaCI6IDIsCiAgICAic2hvcnQiOiAi44OU44Or44Kx44O844K5TCIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogIm1pbGwiLAogICAgIm5hbWUiOiAi5Y2T5LiK55SoIOWhqeODu+OBk+OBl+OCh+OBhuODn+ODqyIsCiAgICAic2l6ZSI6ICLnm7TlvoQ1w5fpq5jjgZU4LjVjbSIsCiAgICAidyI6IDUsCiAgICAiZCI6IDUsCiAgICAiaCI6IDguNSwKICAgICJzaG9ydCI6ICLloanjg7vjgZPjgZfjgofjgYbjg5/jg6siLAogICAgImltZyI6IG51bGwKICB9LAogIHsKICAgICJjb2RlIjogIjg0MDY3ODQ2IiwKICAgICJzbHVnIjogIm5haWwtY2xpcHBlciIsCiAgICAibmFtZSI6ICLjgrnjg4bjg7Pjg6zjgrnniKrliIfjgoogTO+8iFBQ44Kr44OQ44O85LuY77yJIiwKICAgICJzaXplIjogIjEuOMOXOC43w5fljprjgb8yLjBjbSIsCiAgICAidyI6IDEuOCwKICAgICJkIjogMiwKICAgICJoIjogOC43LAogICAgInNob3J0IjogIueIquWIh+OCikwiCiAgfSwKICB7CiAgICAiY29kZSI6ICIxNTg0OTM4MyIsCiAgICAic2x1ZyI6ICJ0d2VlemVycyIsCiAgICAibmFtZSI6ICLjgrnjg4Hjg7zjg6vmr5vmipzjgY0iLAogICAgInNpemUiOiAiMC43w5fplbfjgZU4LjfDl+WOmuOBvzAuN2NtIiwKICAgICJ3IjogMC43LAogICAgImQiOiAwLjcsCiAgICAiaCI6IDguNywKICAgICJzaG9ydCI6ICLmr5vmipzjgY0iCiAgfSwKICB7CiAgICAiY29kZSI6ICIxNTAwMjY0MSIsCiAgICAic2x1ZyI6ICJzb3ktZGlzcGVuc2VyIiwKICAgICJuYW1lIjogIuWNk+S4iueUqCDphqTmsrnlt67jgZciLAogICAgInNpemUiOiAi55u05b6ENcOX6auY44GVOWNtIiwKICAgICJ3IjogNSwKICAgICJkIjogNSwKICAgICJoIjogOSwKICAgICJzaG9ydCI6ICLphqTmsrnlt67jgZciCiAgfSwKICB7CiAgICAiY29kZSI6ICIxNTAwMjY1OCIsCiAgICAic2x1ZyI6ICJvaWwtZGlzcGVuc2VyIiwKICAgICJuYW1lIjogIuWNk+S4iueUqCDjgqrjgqTjg6vlt67jgZciLAogICAgInNpemUiOiAi55u05b6ENcOX6auY44GVMTBjbSIsCiAgICAidyI6IDUsCiAgICAiZCI6IDUsCiAgICAiaCI6IDEwLAogICAgInNob3J0IjogIuOCquOCpOODq+W3ruOBlyIKICB9LAogIHsKICAgICJjb2RlIjogIjQ0OTEyMzYyIiwKICAgICJzbHVnIjogInBldC1yZWZpbGwtMjgwIiwKICAgICJuYW1lIjogIlBFVOipsOabv+ODnOODiOODqyAyODBtbCIsCiAgICAic2l6ZSI6ICI2LjjDlzQuNcOX6auY44GVMTQuNmNtIiwKICAgICJ3IjogNi44LAogICAgImQiOiA0LjUsCiAgICAiaCI6IDE0LjYsCiAgICAic2hvcnQiOiAi6Kmw5pu/MjgwbWwiCiAgfSwKICB7CiAgICAiY29kZSI6ICI0NzczMjg5NCIsCiAgICAic2x1ZyI6ICJhY3J5bGljLTV0aWVyIiwKICAgICJuYW1lIjogIuOCouOCr+ODquODq+Wwj+WIhuOBkeOCseODvOOCuSA15q61IiwKICAgICJzaXplIjogIuebtOW+hDMuNcOX6auY44GVMTIuMWNtIiwKICAgICJ3IjogMy41LAogICAgImQiOiAzLjUsCiAgICAiaCI6IDEyLjEsCiAgICAic2hvcnQiOiAi5bCP5YiG44GR44Kx44O844K5NeautSIKICB9LAogIHsKICAgICJjb2RlIjogIjg0Mzc2NDEyIiwKICAgICJzbHVnIjogInNpbGljb25lLXNwb29uIiwKICAgICJuYW1lIjogIuOCt+ODquOCs+ODvOODs+iqv+eQhuOCueODl+ODvOODsyIsCiAgICAic2l6ZSI6ICLplbfjgZXntIQyNmNtIiwKICAgICJ3IjogNy4yLAogICAgImQiOiAyLAogICAgImgiOiAyNiwKICAgICJzaG9ydCI6ICLoqr/nkIbjgrnjg5fjg7zjg7MiCiAgfSwKICB7CiAgICAiY29kZSI6ICIzODMyODc2NiIsCiAgICAic2x1ZyI6ICJsYWRsZS1zIiwKICAgICJuYW1lIjogIuOCueODhuODs+ODrOOCueOBiueOieODu+WwjyIsCiAgICAic2l6ZSI6ICLluYU3LjXDl+mVt+OBlTI1LjVjbSIsCiAgICAidyI6IDcuNSwKICAgICJkIjogMi41LAogICAgImgiOiAyNS41LAogICAgInNob3J0IjogIuOBiueOieODu+WwjyIKICB9LAogIHsKICAgICJjb2RlIjogIjQ0MjQyNTc1IiwKICAgICJzbHVnIjogInR1cm5lciIsCiAgICAibmFtZSI6ICLjgrnjg4bjg7Pjg6zjgrnjgr/jg7zjg4rjg7wiLAogICAgInNpemUiOiAi5bmFOC41w5fplbfjgZUzM2NtIiwKICAgICJ3IjogOC41LAogICAgImQiOiAxLjUsCiAgICAiaCI6IDMzLAogICAgInNob3J0IjogIuOCv+ODvOODiuODvCIKICB9LAogIHsKICAgICJjb2RlIjogIjQ0MjQyNjUwIiwKICAgICJzbHVnIjogIndoaXNrLWwiLAogICAgIm5hbWUiOiAi44K544OG44Oz44Os44K55rOh56uL44Gm44O75aSnIiwKICAgICJzaXplIjogIuW5hTfDl+mVt+OBlTI5Y20iLAogICAgInciOiA3LAogICAgImQiOiA3LAogICAgImgiOiAyOSwKICAgICJzaG9ydCI6ICLms6Hnq4vjgabjg7vlpKciCiAgfSwKICB7CiAgICAiY29kZSI6ICI4MjMwODY5MyIsCiAgICAic2x1ZyI6ICJ0ZWEtc3RyYWluZXIiLAogICAgIm5hbWUiOiAi44K544OG44Oz44Os44K56Iy244GT44GXIiwKICAgICJzaXplIjogIuW5hTcuNcOX6ZW344GVMTcuNWNtIiwKICAgICJ3IjogNy41LAogICAgImQiOiAyLAogICAgImgiOiAxNy41LAogICAgInNob3J0IjogIuiMtuOBk+OBlyIKICB9LAogIHsKICAgICJjb2RlIjogIjE1ODIwNzk1IiwKICAgICJzbHVnIjogInN0YWlubGVzcy1zb2FwLWRpc2giLAogICAgIm5hbWUiOiAi44K544OG44Oz44Os44K544K944O844OX44OH44Kj44OD44K344OlIiwKICAgICJzaXplIjogIjExw5c4w5fpq5jjgZUxLjVjbSIsCiAgICAidyI6IDExLAogICAgImQiOiA4LAogICAgImgiOiAxLjUsCiAgICAic2hvcnQiOiAi44K944O844OX44OH44Kj44OD44K344OlIgogIH0sCiAgewogICAgImNvZGUiOiAiNjEzOTA3NzIiLAogICAgInNsdWciOiAicG9yY2VsYWluLXRvb3RoYnJ1c2gtc3RhbmQiLAogICAgIm5hbWUiOiAi55m956OB5q2v44OW44Op44K344K544K/44Oz44OJIDHmnKznlKgiLAogICAgInNpemUiOiAi55u05b6ENMOX6auY44GVM2NtIiwKICAgICJ3IjogNCwKICAgICJkIjogNCwKICAgICJoIjogMywKICAgICJzaG9ydCI6ICLmra/jg5bjg6njgrfjgrnjgr/jg7Pjg4kiCiAgfSwKICB7CiAgICAiY29kZSI6ICI4MzY4MDIyMCIsCiAgICAic2x1ZyI6ICJwb3JjZWxhaW4tY3VwIiwKICAgICJuYW1lIjogIueZveejgea0l+mdouOCs+ODg+ODlyIsCiAgICAic2l6ZSI6ICLnm7TlvoQ2LjjDl+mrmOOBlThjbSIsCiAgICAidyI6IDYuOCwKICAgICJkIjogNi44LAogICAgImgiOiA4LAogICAgInNob3J0IjogIua0l+mdouOCs+ODg+ODlyIKICB9LAogIHsKICAgICJjb2RlIjogIjM4MzA0NjIzIiwKICAgICJzbHVnIjogImJhdGgtc3BvbmdlIiwKICAgICJuYW1lIjogIuOCpuODrOOCv+ODs+ODleOCqeODvOODoOS4ieWxpOODkOOCueOCueODneODs+OCuCIsCiAgICAic2l6ZSI6ICI3w5cxNC41w5fljprjgb80LjVjbSIsCiAgICAidyI6IDE0LjUsCiAgICAiZCI6IDcsCiAgICAiaCI6IDQuNSwKICAgICJzaG9ydCI6ICLjg5Djgrnjgrnjg53jg7PjgrgiCiAgfSwKICB7CiAgICAiY29kZSI6ICIwMjg2ODQ0NCIsCiAgICAic2x1ZyI6ICJhY3J5bGljLWNvbnRhaW5lci1zbGltIiwKICAgICJuYW1lIjogIuOCouOCr+ODquODq+Wwj+eJqeWuueWZqCDjgrnjg6rjg6AiLAogICAgInNpemUiOiAi55u05b6EN8OX6auY44GVOS43Y20iLAogICAgInciOiA3LAogICAgImQiOiA3LAogICAgImgiOiA5LjcsCiAgICAic2hvcnQiOiAi5bCP54mp5a655Zmo44K544Oq44OgIgogIH0sCiAgewogICAgImNvZGUiOiAiNDQ5MTIzNzkiLAogICAgInNsdWciOiAicGV0LXJlZmlsbC00MDAiLAogICAgIm5hbWUiOiAiUEVU6Kmw5pu/44Oc44OI44OrIDQwMG1sIiwKICAgICJzaXplIjogIjYuNzXDlzYuNzXDl+mrmOOBlTE1LjJjbSIsCiAgICAidyI6IDYuNzUsCiAgICAiZCI6IDYuNzUsCiAgICAiaCI6IDE1LjIsCiAgICAic2hvcnQiOiAi6Kmw5pu/NDAwbWwiCiAgfSwKICB7CiAgICAiY29kZSI6ICI0NDkxMjQzMCIsCiAgICAic2x1ZyI6ICJwZXQtcmVmaWxsLWZvYW0tMjUwIiwKICAgICJuYW1lIjogIlBFVOipsOabv+ODnOODiOODqyDms6Hjgr/jgqTjg5fjg7syNTBtbCIsCiAgICAic2l6ZSI6ICI2Ljc1w5c2Ljc1w5fpq5jjgZUxMy42Y20iLAogICAgInciOiA2Ljc1LAogICAgImQiOiA2Ljc1LAogICAgImgiOiAxMy42LAogICAgInNob3J0IjogIuazoeOCv+OCpOODlzI1MG1sIgogIH0sCiAgewogICAgImNvZGUiOiBudWxsLAogICAgInNsdWciOiAiZGlzcGVuc2VyLXJvdW5kIiwKICAgICJuYW1lIjogIueZveejgeODh+OCo+OCueODmuODs+OCteODvCDkuLjlnosiLAogICAgInNpemUiOiAi55u05b6EOMOX6auY44GVMTRjbSIsCiAgICAidyI6IDgsCiAgICAiZCI6IDgsCiAgICAiaCI6IDE0LAogICAgInNob3J0IjogIuODh+OCo+OCueODmuODs+OCteODvOS4uOWeiyIsCiAgICAiaW1nIjogbnVsbAogIH0sCiAgewogICAgImNvZGUiOiBudWxsLAogICAgInNsdWciOiAicG9seS1zcHJheS1ib3R0bGUiLAogICAgIm5hbWUiOiAi44Od44Oq44Oc44OI44OrIOOCueODl+ODrOODvOS7mOODu+WwjyAzMDBtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQ2LjXDl+mrmOOBlTE5LjJjbSIsCiAgICAidyI6IDYuNSwKICAgICJkIjogNi41LAogICAgImgiOiAxOS4yLAogICAgInNob3J0IjogIuODneODquODnOODiOODq+WwjyIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogInBldC1yZWZpbGwtd2lkZS1saWQiLAogICAgIm5hbWUiOiAi44OV44K/44GM5aSW44Gb44KLUEVU6Kmw5pu/44Oc44OI44OrIiwKICAgICJzaXplIjogIjEwLjXDlzYuNcOX6auY44GVMjJjbSIsCiAgICAidyI6IDEwLjUsCiAgICAiZCI6IDYuNSwKICAgICJoIjogMjIsCiAgICAic2hvcnQiOiAi44OV44K/44GM5aSW44Gb44KL6Kmw5pu/IiwKICAgICJjb2RlcyI6IFsKICAgICAgIjAyODY4MjA4IiwKICAgICAgIjAyODY4MjE1IgogICAgXQogIH0sCiAgewogICAgImNvZGUiOiAiNDQ5MTIzODYiLAogICAgInNsdWciOiAicGV0LXJlZmlsbC02MDAiLAogICAgIm5hbWUiOiAiUEVU6Kmw5pu/44Oc44OI44OrIDYwMG1sIiwKICAgICJzaXplIjogIjYuNzXDlzYuNzXDl+mrmOOBlTIwY20iLAogICAgInciOiA2Ljc1LAogICAgImQiOiA2Ljc1LAogICAgImgiOiAyMCwKICAgICJzaG9ydCI6ICLoqbDmm782MDBtbCIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogInBldC1yZWZpbGwtZm9hbS00MDAiLAogICAgIm5hbWUiOiAiUEVU6Kmw5pu/44Oc44OI44OrIOazoeOCv+OCpOODl+ODuzQwMG1sIiwKICAgICJzaXplIjogIjYuNzXDlzYuNzXDl+mrmOOBlTE3LjZjbSIsCiAgICAidyI6IDYuNzUsCiAgICAiZCI6IDYuNzUsCiAgICAiaCI6IDE3LjYsCiAgICAic2hvcnQiOiAi5rOh44K/44Kk44OXNDAwbWwiLAogICAgImNvZGVzIjogWwogICAgICAiNDQ5MTI0NDciLAogICAgICAiNDQ5MTI0NjEiCiAgICBdCiAgfSwKICB7CiAgICAiY29kZSI6ICIxODk1ODgwMSIsCiAgICAic2x1ZyI6ICJiYXRoLXNhbHRzLWphciIsCiAgICAibmFtZSI6ICLlhaXmtbTliaTnlKjoqbDmm7/jgrjjg6Pjg7wgMzg1bWwiLAogICAgInNpemUiOiAi55u05b6EOcOX6auY44GV57SEMTBjbSIsCiAgICAidyI6IDksCiAgICAiZCI6IDksCiAgICAiaCI6IDEwLAogICAgInNob3J0IjogIuWFpea1tOWJpOOCuOODo+ODvCIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogImRpc3BlbnNlci1zcXVhcmUiLAogICAgIm5hbWUiOiAi55m956OB44OH44Kj44K544Oa44Oz44K144O8IOinkuWeiyIsCiAgICAic2l6ZSI6ICI3w5c3w5fpq5jjgZUxNGNtIiwKICAgICJ3IjogNywKICAgICJkIjogNywKICAgICJoIjogMTQsCiAgICAic2hvcnQiOiAi44OH44Kj44K544Oa44Oz44K144O86KeS5Z6LIiwKICAgICJpbWciOiBudWxsCiAgfQpdCg== から読み込む。
+   1件の構造: {code, codes, slug, name, size, w, d, h}（w=幅, d=奥行, h=高さ cm）。
+   codeは単一コード、codesは色違いなど複数コードがある場合の配列。どちらも未確認なら code:null。
+   コードの対応付けはJSONを差し替えるだけで反映される。
+   JSONが読めない場合は、下の最小限の予備データで表示する。 */
+var FALLBACK_PRODUCTS = [
+  {"code":"18994298","slug":"pet-spray-30","name":"PET小分けボトル スプレータイプ・30ml","size":"直径3.15×高さ9.85cm","w":3.15,"d":3.15,"h":9.85,"short":"スプレー30ml"},
+  {"code":null,"slug":"pet-pump-30","name":"PET小分けボトル ポンプタイプ・30ml","size":"直径3.15×高さ9.85cm","w":3.15,"d":3.15,"h":9.85,"short":"ポンプ30ml"},
+  {"code":null,"slug":"pet-pump-15","name":"PET小分けボトル ポンプタイプ・15ml","size":"直径2.4×高さ8.7cm","w":2.4,"d":2.4,"h":8.7,"short":"ポンプ15ml"},
+  {"code":null,"slug":"pe-onetouch-50","name":"ポリエチレン小分けボトル ワンタッチキャップ・50ml","size":"直径3.05×高さ10.0cm","w":3.05,"d":3.05,"h":10.0,"short":"ワンタッチ50ml"},
+  {"code":null,"slug":"acrylic-case-l","name":"アクリル小分けケース L","size":"直径3.5×高さ4.3cm","w":3.5,"d":3.5,"h":4.3,"short":"アクリルケースL"}
+];
+var M = {};       /* slug -> {name, size, w(正面幅), h(高さ), short, img} */
+var D3 = {};      /* slug -> [幅, 奥行, 高さ] */
+var CODEMAP = {}; /* 商品コード(文字列) -> slug */
+var CATALOG_SLUGS = [];
+function applyCatalog(list){
+  M = {}; D3 = {}; CODEMAP = {}; CATALOG_SLUGS = [];
+  (list || []).forEach(function(p){
+    if (!p || !p.slug) return;
+    M[p.slug] = {name:p.name, size:p.size, w:p.w, h:p.h, short:p.short || p.name, img:(p.img === null ? null : undefined)};
+    D3[p.slug] = [p.w, p.d, p.h];
+    CATALOG_SLUGS.push(p.slug);
+    if (p.code) CODEMAP[String(p.code)] = p.slug;
+    if (p.codes) p.codes.forEach(function(c){ CODEMAP[String(c)] = p.slug; });
+  });
+}
+function imgOf(slug){ var m = M[slug]; if (!m) return null; return (m.img === null) ? null : "assets/muji/" + slug + ".webp"; }
+
+/* フック用アイテム（slug: 長さcm）。fridgeではフック判定、それ以外は通常判定 */
+var HOOK = {"silicone-spoon":26, "ladle-s":25.5, "turner":33, "whisk-l":29, "tea-strainer":17.5};
+/* tower製品の収納スペース目安（幅×奥行×高さ cm）。tray=trueは高さがフチを超えても立てて置ける */
+var SPACES = {
+  "spice":   {w:3.3, d:3.4, h:10.2},
+  "spiceL":  {w:4.4, d:4.6, h:9.7},
+  "stocker": {w:10.5, d:8.5, h:10},
+  "rack":    {w:18, d:11.5, h:8, tray:true},
+  "boxsq":   {w:6.6, d:6.8, h:10.2, label:"1区画"},
+  "boxwide": {w:7.8, d:6.8, h:10.2, label:"1区画"},
+  "fridge":  {w:24, d:6, h:20, label:"段", hook:35},
+  "bathrack":{w:17.5, d:8, h:8, tray:true},
+  "bath30":  {w:29, d:9.5, h:8.5, tray:true},
+  "bath60":  {w:59, d:9.5, h:8.5, tray:true},
+  "dust":    {w:15, d:7, h:17.5}
+};
+function fmt(n){ return String(Math.round(n * 100) / 100); }
+function r2(n){ return Math.round(n * 100) / 100; }
+/* 判定: ok=収まる / tight=際どい（実測推奨） / no=入らない / hook=フックに掛けられる */
+function judge(slug, pid){
+  var sp = SPACES[pid];
+  if (!sp) return "no";
+  if (HOOK[slug] && sp.hook){
+    return HOOK[slug] <= sp.hook ? "hook" : "no";
+  }
+  var d = D3[slug];
+  if (!d) return "no";
+  var best = null;
+  /* 3辺の向きをすべて試す（幅と奥行の入れ替え、立てた向きも含む） */
+  var perms = [[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+  perms.forEach(function(pm){
+    var ow = r2(Math.max(0, d[pm[0]] - sp.w));
+    var od = r2(Math.max(0, d[pm[1]] - sp.d));
+    var oh = sp.tray ? 0 : r2(Math.max(0, d[pm[2]] - sp.h));
+    var tot = ow + od + oh;
+    if (!best || tot < best.tot) best = {ow:ow, od:od, oh:oh, tot:tot};
+  });
+  if (best.tot <= 0) return "ok";
+  if (best.ow <= 0.3 && best.od <= 0.3 && best.oh <= 0.3) return "tight";
+  if (best.ow === 0 && best.od === 0 && best.oh <= 1.5) return "tight";
+  return "no";
+}
+var VERDICT = {
+  ok:   {cls:"ok",   text:"収まる"},
+  tight:{cls:"tight", text:"際どい（実測推奨）"},
+  no:   {cls:"no",   text:"入らない"},
+  hook: {cls:"hook", text:"フックに掛けられる"}
+};
+
+/* tower製品: name / 外寸表示 / scale正面 w,h / inner / note / fits:[{g:グループ名, items:[[slug, 一言],...]}] */
+var T = [
+ {id:"spice", name:"マグネットスパイスボトルホルダー", size:"幅3.7×奥行3.8×高さ10.5cm", w:3.7, h:10.5,
+  inner:"ボトル径 約3.6cm以下・高さ10.5cm以下（目安）",
+  note:"細身のボトルを1本立てるホルダー。無印の小分けボトル類がちょうど入ります。",
+  fits:[{g:"収まる無印アイテム", items:[
+    ["pet-spray-30","径・高さとも余裕をもってホルダーに立つ"],
+    ["pet-pump-30","ポンプヘッドまで含めて高さ内に収まる"],
+    ["pet-pump-15","細身で余裕あり"],
+    ["pe-onetouch-50","径は余裕あり。高さは上限近く（目安）で実測推奨"],
+    ["acrylic-case-l","径が上限ぎりぎり（目安）で実測推奨。粉末スパイスのケースに"]
+  ]}]},
+ {id:"spiceL", name:"マグネットスパイスボトルホルダー L", size:"幅4.8×奥行5×高さ10cm", w:4.8, h:10,
+  inner:"ボトル径 約4.6cm以下・高さ10cm以下（目安）",
+  note:"Lサイズでも、径 約4.6cmを超える無印の卓上用オイル差し・醤油差し（直径約5cm）は入りません。確実に合うのはこの4点です。",
+  fits:[{g:"収まる無印アイテム", items:[
+    ["pe-onetouch-50","高さが上限とほぼ同じ（目安）で実測推奨。径は余裕あり"],
+    ["pet-spray-30","径・高さとも収まる"],
+    ["pet-pump-30","径・高さとも収まる"],
+    ["acrylic-case-l","径・高さとも余裕あり"]
+  ]}]},
+ {id:"stocker", name:"マグネット調味料ストッカー", size:"幅11×奥行9×高さ10.5cm", w:11, h:10.5,
+  inner:"約10.3×8.3×高さ10cm（目安）",
+  note:"半透明のキャニスター型ストッカー。密封ビンが1個すっぽり入る大きさです。",
+  fits:[{g:"収まる無印アイテム", items:[
+    ["glass-jar-170","内寸の奥行（目安8.3cm）に直径8cmが収まる。実測推奨"],
+    ["glass-jar-225","奥行に収まり、高さも余裕あり。実測推奨"],
+    ["pp-case-m","中の小分け整理に。重ねて入れられる"],
+    ["pp-pill-s","平たく収まる。小物・薬の整理に"],
+    ["pp-case-ss","余裕をもって収まる"]
+  ]}]},
+ {id:"rack", name:"マグネットストッカーラック", size:"幅18.5×奥行12×高さ8.5cm", w:18.5, h:8.5,
+  inner:"底面 約18×11.5cm（目安）",
+  note:"平らな台＋高い背面板のL字シェルフ。調味料を並べる台として使えます。",
+  fits:[{g:"収まる無印アイテム", items:[
+    ["glass-jar-225","台に2個並べられる。高さは背面板（8.5cm）とほぼ同じ"],
+    ["glass-jar-170","台に2個並べられる"],
+    ["pp-case-l","底面にすっぽり載る"],
+    ["pp-pill-l","長さ17cmが底面の幅に収まる"],
+    ["mill","高さが背面板とそろう（目安）。調味料置きとして自然"]
+  ]}]},
+ {id:"boxsq", name:"マグネットストレージボックス スクエア", size:"幅7×奥行7.2×高さ10.5cm", w:7, h:10.5,
+  inner:"1区画 約3.2×6.6×高さ10cm（目安）／仕切り1枚で2区画",
+  note:"仕切りで2区画に分かれるボックス。1区画ずつの目安で判定しています。",
+  fits:[{g:"収まる無印アイテム（1区画あたり）", items:[
+    ["pet-spray-30","1区画に1本立つ。径・高さとも上限近く（目安）で実測推奨"],
+    ["pet-pump-15","余裕をもって立つ"],
+    ["pe-onetouch-50","高さが区画の上限とほぼ同じ（目安）で実測推奨"],
+    ["nail-clipper","立てて収納。厚み2.0cm・幅1.8cmで区画に収まる"],
+    ["tweezers","細長く、立てて収まる"]
+  ]}]},
+ {id:"boxwide", name:"マグネットストレージボックス ワイド", size:"幅24.5×奥行7.2×高さ10.5cm", w:24.5, h:10.5,
+  inner:"1区画 約7.8×6.6×高さ10cm（目安）／仕切り2枚で3区画",
+  note:"仕切りで3区画に分かれる横長ボックス。1区画ずつの目安で判定しています。",
+  fits:[{g:"収まる無印アイテム（1区画あたり）", items:[
+    ["pp-case-m","1区画に平たく収まる"],
+    ["pp-case-ss","1区画に平たく収まる"],
+    ["acrylic-case-l","区画に立てて収まる"],
+    ["pet-spray-30","1区画に立つ。高さは上限近く（目安）で実測推奨"],
+    ["pp-pill-s","立てて収納。縦に立てると奥行6.6cm・厚み2.0cmで区画に収まる"]
+  ]}]},
+ {id:"fridge", name:"冷蔵庫サイドラック", size:"幅24.5×奥行6.5×高さ34cm", w:24.5, h:34,
+  inner:"各段 奥行 約5.8cm・幅約24cm（目安）／下部フック5個",
+  note:"3段ラック＋下部フックの冷蔵庫横ラック。高さのある物は最上段へ、キッチンツールはフックに掛けます。",
+  fits:[
+   {g:"段に置く", items:[
+    ["soy-dispenser","下段・中段に立つ。直径5cmが段の奥行に収まる"],
+    ["oil-dispenser","下段・中段に立つ。高さ10cmは段間隔の上限近く（目安）で実測推奨"],
+    ["mill","下段・中段に立つ"],
+    ["pet-refill-280","奥行4.5cmで段に載る。高さがあるので最上段に"],
+    ["acrylic-5tier","スパイス入れとして最上段に立つ"]
+   ]},
+   {g:"フックに掛ける", items:[
+    ["silicone-spoon","柄先端の穴をフックに掛ける"],
+    ["ladle-s","柄先端の穴をフックに掛ける"],
+    ["turner","柄先端の穴をフックに掛ける"],
+    ["whisk-l","柄先端の穴をフックに掛ける"],
+    ["tea-strainer","柄先端の穴をフックに掛ける"]
+   ]}
+  ]},
+ {id:"bathrack", name:"マグネットバスルームラック", size:"幅18×奥行8.5×高さ8cm", w:18, h:8,
+  inner:"トレイ内寸 約17.5×8cm（目安）",
+  note:"浅いトレイ＋背面板のラック。トレイの底面に載るかどうかで判定しています。",
+  fits:[{g:"収まる無印アイテム", items:[
+    ["stainless-soap-dish","奥行8cmがトレイにほぼぴったり（目安）で実測推奨。石けん置きとして自然"],
+    ["porcelain-toothbrush-stand","トレイに載る"],
+    ["porcelain-cup","直径6.8cmがトレイの奥行に収まる"],
+    ["bath-sponge","底面14.5×7cmがトレイに収まる"],
+    ["acrylic-container-slim","綿棒などの容器としてトレイに立つ"]
+  ]}]},
+ {id:"bath30", name:"マグネットバスルーム収納ラック W30", size:"幅30×奥行10×高さ9cm", w:30, h:9,
+  inner:"内寸 約29×9.4cm（目安）",
+  note:"深いトレイ型。ボトルの高さがフチ（9cm）を超えても立てて置けるため、底面で判定しています。",
+  fits:[{g:"収まる無印アイテム", items:[
+    ["pet-refill-400","底面に余裕をもって立つ"],
+    ["pet-refill-280","奥行4.5cmで、前後に2本並べることもできる"],
+    ["pet-refill-foam-250","底面に立つ"],
+    ["dispenser-round","直径8cmがトレイの奥行（目安9.4cm）に収まる"],
+    ["poly-spray-bottle","浴室掃除用スプレーとして立てる"]
+  ]}]},
+ {id:"bath60", name:"マグネットバスルーム収納ラック W60", size:"幅60×奥行10×高さ9cm", w:60, h:9,
+  inner:"内寸 約59×9.4cm（目安）",
+  note:"W30の倍幅の深いトレイ型。大きなボトルや家族分の詰替を並べて置けます。",
+  fits:[{g:"収まる無印アイテム", items:[
+    ["pet-refill-wide-lid","幅10.5cmの大きなボトルもW60なら余裕をもって立つ"],
+    ["pet-refill-600","シャンプー・コンディショナー・ボディソープを並べて置ける"],
+    ["pet-refill-foam-400","底面に立つ"],
+    ["bath-salts-jar","直径9cmがトレイの奥行（目安9.4cm）にほぼぴったり（目安）で実測推奨"],
+    ["dispenser-square","底面に立つ。液体ソープ用"]
+  ]}]},
+ {id:"dust", name:"マグネットダストボックス＆収納ケース", size:"内寸 幅15×奥行7×高さ17.5cm", w:15, h:17.5,
+  inner:"内寸15×7×17.5cm（公式の内寸）",
+  note:"フラップ式フタ付き。この製品だけは公式の内寸が公表されているため、目安ではなく内寸そのもので判定しています。",
+  fits:[{g:"収まる無印アイテム", items:[
+    ["pp-case-m","重ねて収納できる"],
+    ["pp-case-s","長さ10cmを幅15cmの方向に向けて収まる"],
+    ["pp-pill-s","奥行6.6cmが内寸の奥行7cmに収まる"],
+    ["pp-pill-l","立てて収納。長さ17cmが高さ17.5cmの内寸に収まる"],
+    ["acrylic-case-l","小物・クリーム類の容器として収まる"]
+  ]}]}
+];
+
+var grid = document.getElementById("prodGrid");
+T.forEach(function(p, i){
+  var b = document.createElement("button");
+  b.type = "button";
+  b.className = "prod-btn";
+  b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+  b.setAttribute("aria-label", p.name + "を選ぶ");
+  b.innerHTML = '<span class="thumb"><img src="assets/tower/' + p.id + '.webp" alt="" loading="lazy" /></span>' +
+    '<span class="pname">' + p.name.replace("マグネット","") + '</span>' +
+    '<span class="psize">' + p.size + '</span>';
+  b.addEventListener("click", function(){ select(p.id); });
+  b.dataset.pid = p.id;
+  grid.appendChild(b);
+});
+
+function esc(s){ return s; }
+
+var currentPid = "spice";
+
+function renderScale(){}
+
+/* 「収まる無印アイテム」のスライドに入れるアイテム数（初期値25点まで） */
+var SLIDE_LIMIT = 25;
+function buildCarousel(items){
+  var carousel = document.createElement("div");
+  carousel.className = "carousel-wrap";
+  var prevBtn = document.createElement("button");
+  prevBtn.type = "button";
+  prevBtn.className = "slide-btn slide-prev";
+  prevBtn.setAttribute("aria-label", "前のアイテムへ");
+  prevBtn.innerHTML = '<span aria-hidden="true">‹</span>';
+  var nextBtn = document.createElement("button");
+  nextBtn.type = "button";
+  nextBtn.className = "slide-btn slide-next";
+  nextBtn.setAttribute("aria-label", "次のアイテムへ");
+  nextBtn.innerHTML = '<span aria-hidden="true">›</span>';
+  var gridEl = document.createElement("div");
+  gridEl.className = "muji-grid";
+  carousel.appendChild(prevBtn);
+  carousel.appendChild(gridEl);
+  carousel.appendChild(nextBtn);
+  function step(dir){
+    var card = gridEl.querySelector(".muji-card");
+    var w = card ? card.offsetWidth + 14 : 266;
+    gridEl.scrollBy({left: dir * w, behavior: "smooth"});
+  }
+  prevBtn.addEventListener("click", function(){ step(-1); });
+  nextBtn.addEventListener("click", function(){ step(1); });
+  function syncBtns(){
+    var max = gridEl.scrollWidth - gridEl.clientWidth - 2;
+    prevBtn.disabled = gridEl.scrollLeft <= 2;
+    nextBtn.disabled = gridEl.scrollLeft >= max;
+  }
+  gridEl.addEventListener("scroll", syncBtns, {passive:true});
+  setTimeout(syncBtns, 60);
+  items.forEach(function(it){
+    var m = M[it[0]];
+    if (!m) return;
+    var img = imgOf(it[0]);
+    var card = document.createElement("article");
+    card.className = "muji-card";
+    var thumb = img
+      ? '<div class="muji-thumb"><img src="' + img + '" alt="' + m.name + 'の線画" loading="lazy" /></div>'
+      : '<div class="muji-thumb"><span class="noimg">線画準備中</span></div>';
+    card.innerHTML = thumb +
+      '<div class="muji-body"><h3>' + m.name + '</h3>' +
+      '<p class="muji-size">実寸 ' + m.size + '</p>' +
+      '<p class="muji-fit">' + it[1] + '</p>' +
+      '<a class="btn" href="' + amz("無印良品 " + m.name) + '" target="_blank" rel="noopener sponsored"><span class="btn-tx">Amazonで探す</span></a></div>';
+    gridEl.appendChild(card);
+  });
+  /* スライドドット（カードが2枚以上のときだけ） */
+  var cardCount = gridEl.children.length;
+  if (cardCount > 1){
+    var dots = document.createElement("div");
+    dots.className = "slide-dots";
+    for (var di = 0; di < cardCount; di++){
+      (function(idx){
+        var db = document.createElement("button");
+        db.type = "button";
+        db.setAttribute("aria-label", (idx + 1) + "番目のアイテムへ");
+        if (idx === 0) db.setAttribute("aria-current", "true");
+        db.addEventListener("click", function(){
+          var c = gridEl.querySelector(".muji-card");
+          var w = c ? c.offsetWidth + 14 : 266;
+          gridEl.scrollTo({left: idx * w, behavior: "smooth"});
+        });
+        dots.appendChild(db);
+      })(di);
+    }
+    carousel.appendChild(dots);
+    gridEl.addEventListener("scroll", function(){
+      var c = gridEl.querySelector(".muji-card");
+      var w = c ? c.offsetWidth + 14 : 266;
+      var idx = Math.min(cardCount - 1, Math.max(0, Math.round(gridEl.scrollLeft / w)));
+      var dbtns = dots.querySelectorAll("button");
+      dbtns.forEach(function(b, bi){
+        if (bi === idx) b.setAttribute("aria-current", "true");
+        else b.removeAttribute("aria-current");
+      });
+    }, {passive:true});
+  }
+  return carousel;
+}
+
+function select(pid){
+  var p = null;
+  T.forEach(function(x){ if (x.id === pid) p = x; });
+  if (!p) return;
+  currentPid = pid;
+  var btns = grid.querySelectorAll(".prod-btn");
+  btns.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.pid === pid ? "true" : "false"); });
+
+  document.getElementById("fitSub").textContent = "「" + p.name + "」に収まる無印良品の定番アイテムです。自動判定で収まるアイテムも含め、スライドには最大25点まで並びます。";
+
+  renderScale();
+
+  /* cards: 定番アイテムに、自動判定で収まるアイテムを加えてスライド合計25点まで表示 */
+  var wrap = document.getElementById("fitGroups");
+  wrap.innerHTML = "";
+  var shownSlugs = {};
+  var shownCount = 0;
+  p.fits.forEach(function(g){
+    /* 見出し「収まる無印アイテム」と重なるグループ名は表示しない */
+    if (g.g.indexOf("収まる無印アイテム") !== 0){
+      var head = document.createElement("p");
+      head.className = "group-head";
+      head.innerHTML = '<span class="dot"></span>' + g.g;
+      wrap.appendChild(head);
+    }
+    g.items.forEach(function(it){
+      if (M[it[0]]){ shownSlugs[it[0]] = true; shownCount++; }
+    });
+    wrap.appendChild(buildCarousel(g.items));
+  });
+  /* 定番にないアイテムも、自動判定で収まると判定されたものはスライド25点まで追加する */
+  if (shownCount < SLIDE_LIMIT){
+    var extras = [];
+    CATALOG_SLUGS.forEach(function(slug){
+      if (shownCount + extras.length >= SLIDE_LIMIT) return;
+      if (shownSlugs[slug] || !M[slug]) return;
+      var v = judge(slug, pid);
+      if (v === "no") return;
+      var note = v === "hook"
+        ? "柄先端の穴をフックに掛けられます（自動判定）"
+        : (v === "tight"
+          ? "スペースの目安に対して際どいため、実測推奨です（自動判定）"
+          : "実寸がスペースの目安寸法におさまります（自動判定）");
+      extras.push([slug, note]);
+    });
+    if (extras.length){
+      var exHead = document.createElement("p");
+      exHead.className = "group-head";
+      exHead.innerHTML = '<span class="dot"></span>そのほかに収まるアイテム（自動判定）';
+      wrap.appendChild(exHead);
+      wrap.appendChild(buildCarousel(extras));
+    }
+  }
+
+  renderCustom();
+}
+
+/* ---- 自分で選んで追加 ---- */
+var customAdded = [];
+var customGrid = document.getElementById("customGrid");
+var customSelect = document.getElementById("customSelect");
+var customEmpty = document.getElementById("customEmpty");
+var customPrev = document.getElementById("customPrev");
+var customNext = document.getElementById("customNext");
+
+function buildPicker(){
+  customSelect.innerHTML = "";
+  CATALOG_SLUGS.forEach(function(slug){
+    if (!M[slug]) return;
+    var opt = document.createElement("option");
+    opt.value = slug;
+    opt.textContent = M[slug].name;
+    customSelect.appendChild(opt);
+  });
+}
+
+function spaceText(pid){
+  var sp = SPACES[pid];
+  var s = fmt(sp.w) + "×" + fmt(sp.d) + "×" + fmt(sp.h) + "cm";
+  if (sp.label) s += "（" + sp.label + "）";
+  if (sp.hook) s += "／フックは長さ" + sp.hook + "cmまで";
+  return s;
+}
+
+function renderCustom(){
+  var p = null;
+  T.forEach(function(x){ if (x.id === currentPid) p = x; });
+  customGrid.innerHTML = "";
+  customEmpty.style.display = customAdded.length ? "none" : "";
+  document.getElementById("customCarousel").hidden = !customAdded.length;
+  var opts = customSelect.querySelectorAll("option");
+  opts.forEach(function(o){ o.disabled = customAdded.indexOf(o.value) !== -1; });
+  customAdded.forEach(function(slug){
+    var m = M[slug];
+    var v = VERDICT[judge(slug, currentPid)];
+    var img = imgOf(slug);
+    var card = document.createElement("article");
+    card.className = "muji-card custom";
+    var isManual = !!MANUAL[slug];
+    var thumb = isManual
+      ? '<div class="muji-thumb"><span class="noimg">実寸入力</span></div>'
+      : (img
+        ? '<div class="muji-thumb"><img src="' + img + '" alt="' + m.name + 'の線画" loading="lazy" /></div>'
+        : '<div class="muji-thumb"><span class="noimg">線画準備中</span></div>');
+    var itemDims = HOOK[slug]
+      ? "長さ " + fmt(HOOK[slug]) + "cm"
+      : fmt(D3[slug][0]) + "×" + fmt(D3[slug][1]) + "×" + fmt(D3[slug][2]) + "cm（幅×奥行×高さ）";
+    var fitNote = "";
+    var sp = SPACES[currentPid];
+    if (sp.tray && v.cls === "ok" && D3[slug][2] > sp.h && !HOOK[slug]){
+      fitNote = "高さはフチを超えますが、立てて置けます。";
+    }
+    if (v.cls === "hook"){
+      fitNote = "柄先端の穴を下部フックに掛けます。";
+    }
+    card.innerHTML = thumb +
+      '<button type="button" class="remove-btn" aria-label="' + m.name + 'を削除">×</button>' +
+      '<div class="muji-body"><h3>' + m.name + '</h3>' +
+      '<p class="muji-size">実寸 ' + m.size + '</p>' +
+      '<p style="margin:0"><span class="verdict ' + v.cls + '">' + v.text + '</span></p>' +
+      '<p class="vs">アイテム ' + itemDims + '<br />スペース目安 ' + spaceText(currentPid) + '</p>' +
+      '<p class="muji-fit">' + fitNote + '</p>' +
+      '<a class="btn" href="' + amz(isManual ? MANUAL[slug].code : "無印良品 " + m.name) + '" target="_blank" rel="noopener sponsored"><span class="btn-tx">Amazonで探す</span></a></div>';
+    card.querySelector(".remove-btn").addEventListener("click", function(){
+      customAdded = customAdded.filter(function(s){ return s !== slug; });
+      if (MANUAL[slug]){ delete MANUAL[slug]; delete M[slug]; delete D3[slug]; }
+      renderCustom();
+    });
+    customGrid.appendChild(card);
+  });
+  /* スライドドット（カードが2枚以上のときだけ） */
+  var cDots = document.getElementById("customDots");
+  cDots.innerHTML = "";
+  cDots.style.display = customAdded.length > 1 ? "" : "none";
+  customAdded.forEach(function(_, idx){
+    var db = document.createElement("button");
+    db.type = "button";
+    db.setAttribute("aria-label", (idx + 1) + "番目のアイテムへ");
+    if (idx === 0) db.setAttribute("aria-current", "true");
+    db.addEventListener("click", function(){
+      var c = customGrid.querySelector(".muji-card");
+      var w = c ? c.offsetWidth + 14 : 266;
+      customGrid.scrollTo({left: idx * w, behavior: "smooth"});
+    });
+    cDots.appendChild(db);
+  });
+  syncCustomBtns();
+  renderScale();
+}
+function syncCustomBtns(){
+  var max = customGrid.scrollWidth - customGrid.clientWidth - 2;
+  customPrev.disabled = customGrid.scrollLeft <= 2;
+  customNext.disabled = customGrid.scrollLeft >= max;
+  var cDots = document.getElementById("customDots");
+  if (cDots && customAdded.length > 1){
+    var c = customGrid.querySelector(".muji-card");
+    var w = c ? c.offsetWidth + 14 : 266;
+    var idx = Math.min(customAdded.length - 1, Math.max(0, Math.round(customGrid.scrollLeft / w)));
+    var dbtns = cDots.querySelectorAll("button");
+    dbtns.forEach(function(b, bi){
+      if (bi === idx) b.setAttribute("aria-current", "true");
+      else b.removeAttribute("aria-current");
+    });
+  }
+}
+function customStep(dir){
+  var card = customGrid.querySelector(".muji-card");
+  var w = card ? card.offsetWidth + 14 : 266;
+  customGrid.scrollBy({left: dir * w, behavior: "smooth"});
+}
+customPrev.addEventListener("click", function(){ customStep(-1); });
+customNext.addEventListener("click", function(){ customStep(1); });
+customGrid.addEventListener("scroll", syncCustomBtns, {passive:true});
+document.getElementById("customAdd").addEventListener("click", function(){
+  var slug = customSelect.value;
+  if (!slug || customAdded.indexOf(slug) !== -1) return;
+  customAdded.push(slug);
+  renderCustom();
+  setTimeout(function(){
+    customGrid.scrollTo({left: customGrid.scrollWidth, behavior: "smooth"});
+    syncCustomBtns();
+  }, 60);
+});
+
+/* ---- 商品コードで探す ---- */
+var MANUAL = {}; /* 実寸を手入力したアイテム: key -> {code}（寸法はM/D3に登録） */
+var lastCode = "";
+var codeInput = document.getElementById("codeInput");
+var codeResult = document.getElementById("codeResult");
+var codeMsg = document.getElementById("codeMsg");
+var codeMissing = document.getElementById("codeMissing");
+
+function scrollCustomToEnd(){
+  setTimeout(function(){
+    customGrid.scrollTo({left: customGrid.scrollWidth, behavior: "smooth"});
+    syncCustomBtns();
+  }, 60);
+}
+function searchByCode(){
+  var code = codeInput.value.replace(/[^0-9]/g, "");
+  codeResult.hidden = false;
+  if (!/^\d{8}$/.test(code)){
+    codeMsg.textContent = "8桁の数字で入力してください（例：18994298）。";
+    codeMissing.hidden = true;
+    return;
+  }
+  lastCode = code;
+  var slug = CODEMAP[code];
+  if (slug && M[slug]){
+    codeMissing.hidden = true;
+    if (customAdded.indexOf(slug) === -1){
+      customAdded.push(slug);
+      renderCustom();
+      scrollCustomToEnd();
+      codeMsg.textContent = "コード " + code + " は「" + M[slug].name + "」でした。「自分で選んで追加」の一覧に、判定つきで追加しました。";
+    } else {
+      codeMsg.textContent = "コード " + code + " は「" + M[slug].name + "」です。すでに一覧に追加されています。";
+    }
+    return;
+  }
+  /* 対応表にないコードは推測で補わず、必ず「未登録」として扱う */
+  codeMsg.textContent = "このコード（" + code + "）は未登録でした。外部で検索するか、実寸を入力するとその場で判定が出ます。";
+  document.getElementById("rakutenBtn").href = "https://search.rakuten.co.jp/search/mall/" + encodeURIComponent(code) + "/";
+  document.getElementById("amzCodeBtn").href = amz(code);
+  codeMissing.hidden = false;
+}
+document.getElementById("codeBtn").addEventListener("click", searchByCode);
+codeInput.addEventListener("keydown", function(e){
+  if (e.key === "Enter"){ e.preventDefault(); searchByCode(); }
+});
+
+var manShape = document.getElementById("manShape");
+manShape.addEventListener("change", function(){
+  var cyl = manShape.value === "cyl";
+  document.getElementById("manBoxRow").hidden = cyl;
+  document.getElementById("manCylRow").hidden = !cyl;
+});
+document.getElementById("manualForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var err = document.getElementById("manErr");
+  var w, d, h, sizeText;
+  if (manShape.value === "cyl"){
+    var dia = parseFloat(document.getElementById("manDia").value);
+    var hc = parseFloat(document.getElementById("manHC").value);
+    if (!(dia > 0) || !(hc > 0)){ err.textContent = "直径と高さを入力してください。"; return; }
+    w = dia; d = dia; h = hc;
+    sizeText = "直径" + fmt(dia) + "×高さ" + fmt(hc) + "cm（手入力）";
+  } else {
+    var bw = parseFloat(document.getElementById("manW").value);
+    var bd = parseFloat(document.getElementById("manD").value);
+    var bh = parseFloat(document.getElementById("manH").value);
+    if (!(bw > 0) || !(bd > 0) || !(bh > 0)){ err.textContent = "幅・奥行・高さを入力してください。"; return; }
+    w = bw; d = bd; h = bh;
+    sizeText = "幅" + fmt(bw) + "×奥行" + fmt(bd) + "×高さ" + fmt(bh) + "cm（手入力）";
+  }
+  err.textContent = "";
+  var code = lastCode || "手入力";
+  var key = "manual-" + code;
+  MANUAL[key] = {code: code};
+  M[key] = {name: "商品コード " + code, size: sizeText, w: w, h: h, short: code, img: null};
+  D3[key] = [w, d, h];
+  if (customAdded.indexOf(key) === -1) customAdded.push(key);
+  renderCustom();
+  scrollCustomToEnd();
+  codeMsg.textContent = "実寸を入力したアイテム（商品コード " + code + "）を「自分で選んで追加」の一覧に追加しました。";
+});
+
+/* ---- 商品リスト(JSON)の読み込みと初期化 ---- */
+function initCatalog(list){
+  applyCatalog(list);
+  buildPicker();
+  select(currentPid);
+}
+if (window.fetch){
+  fetch("data:application/json;base64,WwogIHsKICAgICJjb2RlIjogIjE4OTk0Mjk4IiwKICAgICJzbHVnIjogInBldC1zcHJheS0zMCIsCiAgICAibmFtZSI6ICJQRVTlsI/liIbjgZHjg5zjg4jjg6sg44K544OX44Os44O844K/44Kk44OX44O7MzBtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQzLjE1w5fpq5jjgZU5Ljg1Y20iLAogICAgInciOiAzLjE1LAogICAgImQiOiAzLjE1LAogICAgImgiOiA5Ljg1LAogICAgInNob3J0IjogIuOCueODl+ODrOODvDMwbWwiCiAgfSwKICB7CiAgICAiY29kZSI6ICIxODk5NDI0MyIsCiAgICAic2x1ZyI6ICJwZXQtcHVtcC0zMCIsCiAgICAibmFtZSI6ICJQRVTlsI/liIbjgZHjg5zjg4jjg6sg44Od44Oz44OX44K/44Kk44OX44O7MzBtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQzLjE1w5fpq5jjgZU5Ljg1Y20iLAogICAgInciOiAzLjE1LAogICAgImQiOiAzLjE1LAogICAgImgiOiA5Ljg1LAogICAgInNob3J0IjogIuODneODs+ODlzMwbWwiCiAgfSwKICB7CiAgICAiY29kZSI6ICIxODk5NDIzNiIsCiAgICAic2x1ZyI6ICJwZXQtcHVtcC0xNSIsCiAgICAibmFtZSI6ICJQRVTlsI/liIbjgZHjg5zjg4jjg6sg44Od44Oz44OX44K/44Kk44OX44O7MTVtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQyLjTDl+mrmOOBlTguN2NtIiwKICAgICJ3IjogMi40LAogICAgImQiOiAyLjQsCiAgICAiaCI6IDguNywKICAgICJzaG9ydCI6ICLjg53jg7Pjg5cxNW1sIgogIH0sCiAgewogICAgImNvZGUiOiAiMTg5OTQxODIiLAogICAgInNsdWciOiAicGUtb25ldG91Y2gtNTAiLAogICAgIm5hbWUiOiAi44Od44Oq44Ko44OB44Os44Oz5bCP5YiG44GR44Oc44OI44OrIOODr+ODs+OCv+ODg+ODgeOCreODo+ODg+ODl+ODuzUwbWwiLAogICAgInNpemUiOiAi55u05b6EMy4wNcOX6auY44GVMTAuMGNtIiwKICAgICJ3IjogMy4wNSwKICAgICJkIjogMy4wNSwKICAgICJoIjogMTAsCiAgICAic2hvcnQiOiAi44Ov44Oz44K/44OD44OBNTBtbCIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogImFjcnlsaWMtY2FzZS1sIiwKICAgICJuYW1lIjogIuOCouOCr+ODquODq+Wwj+WIhuOBkeOCseODvOOCuSBMIiwKICAgICJzaXplIjogIuebtOW+hDMuNcOX6auY44GVNC4zY20iLAogICAgInciOiAzLjUsCiAgICAiZCI6IDMuNSwKICAgICJoIjogNC4zLAogICAgInNob3J0IjogIuOCouOCr+ODquODq+OCseODvOOCuUwiCiAgfSwKICB7CiAgICAiY29kZSI6ICI2MTgzODMwNCIsCiAgICAic2x1ZyI6ICJnbGFzcy1qYXItMTcwIiwKICAgICJuYW1lIjogIuOCveODvOODgOOCrOODqeOCueWvhuWwgeODk+ODsyDntIQxNzBtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQ4w5fpq5jjgZU3Y20iLAogICAgInciOiA4LAogICAgImQiOiA4LAogICAgImgiOiA3LAogICAgInNob3J0IjogIuWvhuWwgeODk+ODszE3MG1sIgogIH0sCiAgewogICAgImNvZGUiOiAiNjE4MzgzMTEiLAogICAgInNsdWciOiAiZ2xhc3MtamFyLTIyNSIsCiAgICAibmFtZSI6ICLjgr3jg7zjg4Djgqzjg6njgrnlr4blsIHjg5Pjg7Mg57SEMjI1bWwiLAogICAgInNpemUiOiAi55u05b6EOMOX6auY44GVOGNtIiwKICAgICJ3IjogOCwKICAgICJkIjogOCwKICAgICJoIjogOCwKICAgICJzaG9ydCI6ICLlr4blsIHjg5Pjg7MyMjVtbCIKICB9LAogIHsKICAgICJjb2RlIjogIjAyNTQ3NjkxIiwKICAgICJzbHVnIjogInBwLWNhc2UtbSIsCiAgICAibmFtZSI6ICLjg53jg6rjg5fjg63jg5Tjg6zjg7PlsI/nianjgrHjg7zjgrnjg7tNIiwKICAgICJzaXplIjogIjYuNMOXNS4yw5fpq5jjgZUyLjBjbSIsCiAgICAidyI6IDYuNCwKICAgICJkIjogNS4yLAogICAgImgiOiAyLAogICAgInNob3J0IjogIuWwj+eJqeOCseODvOOCuU0iCiAgfSwKICB7CiAgICAiY29kZSI6ICI4MjIwMjkzOSIsCiAgICAic2x1ZyI6ICJwcC1jYXNlLXMiLAogICAgIm5hbWUiOiAi44Od44Oq44OX44Ot44OU44Os44Oz5bCP54mp44Kx44O844K544O7UyIsCiAgICAic2l6ZSI6ICIzLjfDlzEww5fpq5jjgZUxLjJjbSIsCiAgICAidyI6IDEwLAogICAgImQiOiAzLjcsCiAgICAiaCI6IDEuMiwKICAgICJzaG9ydCI6ICLlsI/nianjgrHjg7zjgrlTIgogIH0sCiAgewogICAgImNvZGUiOiAiODIyMDI5MjIiLAogICAgInNsdWciOiAicHAtY2FzZS1zcyIsCiAgICAibmFtZSI6ICLjg53jg6rjg5fjg63jg5Tjg6zjg7PlsI/nianjgrHjg7zjgrnjg7tTUyIsCiAgICAic2l6ZSI6ICI2LjPDlzMuN8OX6auY44GVMS4yY20iLAogICAgInciOiA2LjMsCiAgICAiZCI6IDMuNywKICAgICJoIjogMS4yLAogICAgInNob3J0IjogIuWwj+eJqeOCseODvOOCuVNTIgogIH0sCiAgewogICAgImNvZGUiOiAiODIyMDI5NDYiLAogICAgInNsdWciOiAicHAtY2FzZS1sIiwKICAgICJuYW1lIjogIuODneODquODl+ODreODlOODrOODs+Wwj+eJqeOCseODvOOCueODu0wiLAogICAgInNpemUiOiAiMTHDlzcuNcOX6auY44GVNC42Y20iLAogICAgInciOiAxMSwKICAgICJkIjogNy41LAogICAgImgiOiA0LjYsCiAgICAic2hvcnQiOiAi5bCP54mp44Kx44O844K5TCIKICB9LAogIHsKICAgICJjb2RlIjogIjAyNTQ3NjUzIiwKICAgICJzbHVnIjogInBwLXBpbGwtcyIsCiAgICAibmFtZSI6ICLjg53jg6rjg5fjg63jg5Tjg6zjg7Pjg5Tjg6vjgrHjg7zjgrnjg7tTIiwKICAgICJzaXplIjogIjguNcOXNi42w5fpq5jjgZUyLjBjbSIsCiAgICAidyI6IDguNSwKICAgICJkIjogNi42LAogICAgImgiOiAyLAogICAgInNob3J0IjogIuODlOODq+OCseODvOOCuVMiCiAgfSwKICB7CiAgICAiY29kZSI6ICI4MjIwMjkxNSIsCiAgICAic2x1ZyI6ICJwcC1waWxsLWwiLAogICAgIm5hbWUiOiAi44Od44Oq44OX44Ot44OU44Os44Oz44OU44Or44Kx44O844K544O7TCIsCiAgICAic2l6ZSI6ICIxN8OXNi42w5fpq5jjgZUyLjBjbSIsCiAgICAidyI6IDE3LAogICAgImQiOiA2LjYsCiAgICAiaCI6IDIsCiAgICAic2hvcnQiOiAi44OU44Or44Kx44O844K5TCIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogIm1pbGwiLAogICAgIm5hbWUiOiAi5Y2T5LiK55SoIOWhqeODu+OBk+OBl+OCh+OBhuODn+ODqyIsCiAgICAic2l6ZSI6ICLnm7TlvoQ1w5fpq5jjgZU4LjVjbSIsCiAgICAidyI6IDUsCiAgICAiZCI6IDUsCiAgICAiaCI6IDguNSwKICAgICJzaG9ydCI6ICLloanjg7vjgZPjgZfjgofjgYbjg5/jg6siLAogICAgImltZyI6IG51bGwKICB9LAogIHsKICAgICJjb2RlIjogIjg0MDY3ODQ2IiwKICAgICJzbHVnIjogIm5haWwtY2xpcHBlciIsCiAgICAibmFtZSI6ICLjgrnjg4bjg7Pjg6zjgrnniKrliIfjgoogTO+8iFBQ44Kr44OQ44O85LuY77yJIiwKICAgICJzaXplIjogIjEuOMOXOC43w5fljprjgb8yLjBjbSIsCiAgICAidyI6IDEuOCwKICAgICJkIjogMiwKICAgICJoIjogOC43LAogICAgInNob3J0IjogIueIquWIh+OCikwiCiAgfSwKICB7CiAgICAiY29kZSI6ICIxNTg0OTM4MyIsCiAgICAic2x1ZyI6ICJ0d2VlemVycyIsCiAgICAibmFtZSI6ICLjgrnjg4Hjg7zjg6vmr5vmipzjgY0iLAogICAgInNpemUiOiAiMC43w5fplbfjgZU4LjfDl+WOmuOBvzAuN2NtIiwKICAgICJ3IjogMC43LAogICAgImQiOiAwLjcsCiAgICAiaCI6IDguNywKICAgICJzaG9ydCI6ICLmr5vmipzjgY0iCiAgfSwKICB7CiAgICAiY29kZSI6ICIxNTAwMjY0MSIsCiAgICAic2x1ZyI6ICJzb3ktZGlzcGVuc2VyIiwKICAgICJuYW1lIjogIuWNk+S4iueUqCDphqTmsrnlt67jgZciLAogICAgInNpemUiOiAi55u05b6ENcOX6auY44GVOWNtIiwKICAgICJ3IjogNSwKICAgICJkIjogNSwKICAgICJoIjogOSwKICAgICJzaG9ydCI6ICLphqTmsrnlt67jgZciCiAgfSwKICB7CiAgICAiY29kZSI6ICIxNTAwMjY1OCIsCiAgICAic2x1ZyI6ICJvaWwtZGlzcGVuc2VyIiwKICAgICJuYW1lIjogIuWNk+S4iueUqCDjgqrjgqTjg6vlt67jgZciLAogICAgInNpemUiOiAi55u05b6ENcOX6auY44GVMTBjbSIsCiAgICAidyI6IDUsCiAgICAiZCI6IDUsCiAgICAiaCI6IDEwLAogICAgInNob3J0IjogIuOCquOCpOODq+W3ruOBlyIKICB9LAogIHsKICAgICJjb2RlIjogIjQ0OTEyMzYyIiwKICAgICJzbHVnIjogInBldC1yZWZpbGwtMjgwIiwKICAgICJuYW1lIjogIlBFVOipsOabv+ODnOODiOODqyAyODBtbCIsCiAgICAic2l6ZSI6ICI2LjjDlzQuNcOX6auY44GVMTQuNmNtIiwKICAgICJ3IjogNi44LAogICAgImQiOiA0LjUsCiAgICAiaCI6IDE0LjYsCiAgICAic2hvcnQiOiAi6Kmw5pu/MjgwbWwiCiAgfSwKICB7CiAgICAiY29kZSI6ICI0NzczMjg5NCIsCiAgICAic2x1ZyI6ICJhY3J5bGljLTV0aWVyIiwKICAgICJuYW1lIjogIuOCouOCr+ODquODq+Wwj+WIhuOBkeOCseODvOOCuSA15q61IiwKICAgICJzaXplIjogIuebtOW+hDMuNcOX6auY44GVMTIuMWNtIiwKICAgICJ3IjogMy41LAogICAgImQiOiAzLjUsCiAgICAiaCI6IDEyLjEsCiAgICAic2hvcnQiOiAi5bCP5YiG44GR44Kx44O844K5NeautSIKICB9LAogIHsKICAgICJjb2RlIjogIjg0Mzc2NDEyIiwKICAgICJzbHVnIjogInNpbGljb25lLXNwb29uIiwKICAgICJuYW1lIjogIuOCt+ODquOCs+ODvOODs+iqv+eQhuOCueODl+ODvOODsyIsCiAgICAic2l6ZSI6ICLplbfjgZXntIQyNmNtIiwKICAgICJ3IjogNy4yLAogICAgImQiOiAyLAogICAgImgiOiAyNiwKICAgICJzaG9ydCI6ICLoqr/nkIbjgrnjg5fjg7zjg7MiCiAgfSwKICB7CiAgICAiY29kZSI6ICIzODMyODc2NiIsCiAgICAic2x1ZyI6ICJsYWRsZS1zIiwKICAgICJuYW1lIjogIuOCueODhuODs+ODrOOCueOBiueOieODu+WwjyIsCiAgICAic2l6ZSI6ICLluYU3LjXDl+mVt+OBlTI1LjVjbSIsCiAgICAidyI6IDcuNSwKICAgICJkIjogMi41LAogICAgImgiOiAyNS41LAogICAgInNob3J0IjogIuOBiueOieODu+WwjyIKICB9LAogIHsKICAgICJjb2RlIjogIjQ0MjQyNTc1IiwKICAgICJzbHVnIjogInR1cm5lciIsCiAgICAibmFtZSI6ICLjgrnjg4bjg7Pjg6zjgrnjgr/jg7zjg4rjg7wiLAogICAgInNpemUiOiAi5bmFOC41w5fplbfjgZUzM2NtIiwKICAgICJ3IjogOC41LAogICAgImQiOiAxLjUsCiAgICAiaCI6IDMzLAogICAgInNob3J0IjogIuOCv+ODvOODiuODvCIKICB9LAogIHsKICAgICJjb2RlIjogIjQ0MjQyNjUwIiwKICAgICJzbHVnIjogIndoaXNrLWwiLAogICAgIm5hbWUiOiAi44K544OG44Oz44Os44K55rOh56uL44Gm44O75aSnIiwKICAgICJzaXplIjogIuW5hTfDl+mVt+OBlTI5Y20iLAogICAgInciOiA3LAogICAgImQiOiA3LAogICAgImgiOiAyOSwKICAgICJzaG9ydCI6ICLms6Hnq4vjgabjg7vlpKciCiAgfSwKICB7CiAgICAiY29kZSI6ICI4MjMwODY5MyIsCiAgICAic2x1ZyI6ICJ0ZWEtc3RyYWluZXIiLAogICAgIm5hbWUiOiAi44K544OG44Oz44Os44K56Iy244GT44GXIiwKICAgICJzaXplIjogIuW5hTcuNcOX6ZW344GVMTcuNWNtIiwKICAgICJ3IjogNy41LAogICAgImQiOiAyLAogICAgImgiOiAxNy41LAogICAgInNob3J0IjogIuiMtuOBk+OBlyIKICB9LAogIHsKICAgICJjb2RlIjogIjE1ODIwNzk1IiwKICAgICJzbHVnIjogInN0YWlubGVzcy1zb2FwLWRpc2giLAogICAgIm5hbWUiOiAi44K544OG44Oz44Os44K544K944O844OX44OH44Kj44OD44K344OlIiwKICAgICJzaXplIjogIjExw5c4w5fpq5jjgZUxLjVjbSIsCiAgICAidyI6IDExLAogICAgImQiOiA4LAogICAgImgiOiAxLjUsCiAgICAic2hvcnQiOiAi44K944O844OX44OH44Kj44OD44K344OlIgogIH0sCiAgewogICAgImNvZGUiOiAiNjEzOTA3NzIiLAogICAgInNsdWciOiAicG9yY2VsYWluLXRvb3RoYnJ1c2gtc3RhbmQiLAogICAgIm5hbWUiOiAi55m956OB5q2v44OW44Op44K344K544K/44Oz44OJIDHmnKznlKgiLAogICAgInNpemUiOiAi55u05b6ENMOX6auY44GVM2NtIiwKICAgICJ3IjogNCwKICAgICJkIjogNCwKICAgICJoIjogMywKICAgICJzaG9ydCI6ICLmra/jg5bjg6njgrfjgrnjgr/jg7Pjg4kiCiAgfSwKICB7CiAgICAiY29kZSI6ICI4MzY4MDIyMCIsCiAgICAic2x1ZyI6ICJwb3JjZWxhaW4tY3VwIiwKICAgICJuYW1lIjogIueZveejgea0l+mdouOCs+ODg+ODlyIsCiAgICAic2l6ZSI6ICLnm7TlvoQ2LjjDl+mrmOOBlThjbSIsCiAgICAidyI6IDYuOCwKICAgICJkIjogNi44LAogICAgImgiOiA4LAogICAgInNob3J0IjogIua0l+mdouOCs+ODg+ODlyIKICB9LAogIHsKICAgICJjb2RlIjogIjM4MzA0NjIzIiwKICAgICJzbHVnIjogImJhdGgtc3BvbmdlIiwKICAgICJuYW1lIjogIuOCpuODrOOCv+ODs+ODleOCqeODvOODoOS4ieWxpOODkOOCueOCueODneODs+OCuCIsCiAgICAic2l6ZSI6ICI3w5cxNC41w5fljprjgb80LjVjbSIsCiAgICAidyI6IDE0LjUsCiAgICAiZCI6IDcsCiAgICAiaCI6IDQuNSwKICAgICJzaG9ydCI6ICLjg5Djgrnjgrnjg53jg7PjgrgiCiAgfSwKICB7CiAgICAiY29kZSI6ICIwMjg2ODQ0NCIsCiAgICAic2x1ZyI6ICJhY3J5bGljLWNvbnRhaW5lci1zbGltIiwKICAgICJuYW1lIjogIuOCouOCr+ODquODq+Wwj+eJqeWuueWZqCDjgrnjg6rjg6AiLAogICAgInNpemUiOiAi55u05b6EN8OX6auY44GVOS43Y20iLAogICAgInciOiA3LAogICAgImQiOiA3LAogICAgImgiOiA5LjcsCiAgICAic2hvcnQiOiAi5bCP54mp5a655Zmo44K544Oq44OgIgogIH0sCiAgewogICAgImNvZGUiOiAiNDQ5MTIzNzkiLAogICAgInNsdWciOiAicGV0LXJlZmlsbC00MDAiLAogICAgIm5hbWUiOiAiUEVU6Kmw5pu/44Oc44OI44OrIDQwMG1sIiwKICAgICJzaXplIjogIjYuNzXDlzYuNzXDl+mrmOOBlTE1LjJjbSIsCiAgICAidyI6IDYuNzUsCiAgICAiZCI6IDYuNzUsCiAgICAiaCI6IDE1LjIsCiAgICAic2hvcnQiOiAi6Kmw5pu/NDAwbWwiCiAgfSwKICB7CiAgICAiY29kZSI6ICI0NDkxMjQzMCIsCiAgICAic2x1ZyI6ICJwZXQtcmVmaWxsLWZvYW0tMjUwIiwKICAgICJuYW1lIjogIlBFVOipsOabv+ODnOODiOODqyDms6Hjgr/jgqTjg5fjg7syNTBtbCIsCiAgICAic2l6ZSI6ICI2Ljc1w5c2Ljc1w5fpq5jjgZUxMy42Y20iLAogICAgInciOiA2Ljc1LAogICAgImQiOiA2Ljc1LAogICAgImgiOiAxMy42LAogICAgInNob3J0IjogIuazoeOCv+OCpOODlzI1MG1sIgogIH0sCiAgewogICAgImNvZGUiOiBudWxsLAogICAgInNsdWciOiAiZGlzcGVuc2VyLXJvdW5kIiwKICAgICJuYW1lIjogIueZveejgeODh+OCo+OCueODmuODs+OCteODvCDkuLjlnosiLAogICAgInNpemUiOiAi55u05b6EOMOX6auY44GVMTRjbSIsCiAgICAidyI6IDgsCiAgICAiZCI6IDgsCiAgICAiaCI6IDE0LAogICAgInNob3J0IjogIuODh+OCo+OCueODmuODs+OCteODvOS4uOWeiyIsCiAgICAiaW1nIjogbnVsbAogIH0sCiAgewogICAgImNvZGUiOiBudWxsLAogICAgInNsdWciOiAicG9seS1zcHJheS1ib3R0bGUiLAogICAgIm5hbWUiOiAi44Od44Oq44Oc44OI44OrIOOCueODl+ODrOODvOS7mOODu+WwjyAzMDBtbCIsCiAgICAic2l6ZSI6ICLnm7TlvoQ2LjXDl+mrmOOBlTE5LjJjbSIsCiAgICAidyI6IDYuNSwKICAgICJkIjogNi41LAogICAgImgiOiAxOS4yLAogICAgInNob3J0IjogIuODneODquODnOODiOODq+WwjyIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogInBldC1yZWZpbGwtd2lkZS1saWQiLAogICAgIm5hbWUiOiAi44OV44K/44GM5aSW44Gb44KLUEVU6Kmw5pu/44Oc44OI44OrIiwKICAgICJzaXplIjogIjEwLjXDlzYuNcOX6auY44GVMjJjbSIsCiAgICAidyI6IDEwLjUsCiAgICAiZCI6IDYuNSwKICAgICJoIjogMjIsCiAgICAic2hvcnQiOiAi44OV44K/44GM5aSW44Gb44KL6Kmw5pu/IiwKICAgICJjb2RlcyI6IFsKICAgICAgIjAyODY4MjA4IiwKICAgICAgIjAyODY4MjE1IgogICAgXQogIH0sCiAgewogICAgImNvZGUiOiAiNDQ5MTIzODYiLAogICAgInNsdWciOiAicGV0LXJlZmlsbC02MDAiLAogICAgIm5hbWUiOiAiUEVU6Kmw5pu/44Oc44OI44OrIDYwMG1sIiwKICAgICJzaXplIjogIjYuNzXDlzYuNzXDl+mrmOOBlTIwY20iLAogICAgInciOiA2Ljc1LAogICAgImQiOiA2Ljc1LAogICAgImgiOiAyMCwKICAgICJzaG9ydCI6ICLoqbDmm782MDBtbCIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogInBldC1yZWZpbGwtZm9hbS00MDAiLAogICAgIm5hbWUiOiAiUEVU6Kmw5pu/44Oc44OI44OrIOazoeOCv+OCpOODl+ODuzQwMG1sIiwKICAgICJzaXplIjogIjYuNzXDlzYuNzXDl+mrmOOBlTE3LjZjbSIsCiAgICAidyI6IDYuNzUsCiAgICAiZCI6IDYuNzUsCiAgICAiaCI6IDE3LjYsCiAgICAic2hvcnQiOiAi5rOh44K/44Kk44OXNDAwbWwiLAogICAgImNvZGVzIjogWwogICAgICAiNDQ5MTI0NDciLAogICAgICAiNDQ5MTI0NjEiCiAgICBdCiAgfSwKICB7CiAgICAiY29kZSI6ICIxODk1ODgwMSIsCiAgICAic2x1ZyI6ICJiYXRoLXNhbHRzLWphciIsCiAgICAibmFtZSI6ICLlhaXmtbTliaTnlKjoqbDmm7/jgrjjg6Pjg7wgMzg1bWwiLAogICAgInNpemUiOiAi55u05b6EOcOX6auY44GV57SEMTBjbSIsCiAgICAidyI6IDksCiAgICAiZCI6IDksCiAgICAiaCI6IDEwLAogICAgInNob3J0IjogIuWFpea1tOWJpOOCuOODo+ODvCIKICB9LAogIHsKICAgICJjb2RlIjogbnVsbCwKICAgICJzbHVnIjogImRpc3BlbnNlci1zcXVhcmUiLAogICAgIm5hbWUiOiAi55m956OB44OH44Kj44K544Oa44Oz44K144O8IOinkuWeiyIsCiAgICAic2l6ZSI6ICI3w5c3w5fpq5jjgZUxNGNtIiwKICAgICJ3IjogNywKICAgICJkIjogNywKICAgICJoIjogMTQsCiAgICAic2hvcnQiOiAi44OH44Kj44K544Oa44Oz44K144O86KeS5Z6LIiwKICAgICJpbWciOiBudWxsCiAgfQpdCg==").then(function(r){
+    if (!r.ok) throw new Error("http " + r.status);
+    return r.json();
+  }).then(function(list){
+    initCatalog(Array.isArray(list) && list.length ? list : FALLBACK_PRODUCTS);
+  }).catch(function(){
+    initCatalog(FALLBACK_PRODUCTS);
+  });
+} else {
+  initCatalog(FALLBACK_PRODUCTS);
+}
+</script>
+<p class="tsukuriba-disclaimer" style="font-size:10px;text-align:center;padding:8px 16px 0">このツールは、個人で楽しむためのものです。掲載している情報は公式サイトなどをもとに作成していますが、正確性や最新性を保証するものではありません。価格や仕様は、必ず公式サイトでご確認ください。ご利用によって生じたいかなるトラブル・損害についても、当方は一切の責任を負いません。</p><p class="tsukuriba-copyright" style="font-size:10px;text-align:center;padding:0 16px 16px">© 2026 つくりば</p></body>
+</html>
